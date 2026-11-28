@@ -1,7 +1,22 @@
 {
- "updated": "2026-11-28 20:11",
+ "updated": "2026-11-28 22:59",
  "last_push_day": "2026-11-28",
  "listings": [
+  {
+   "id": "hva-7822444",
+   "source": "HardverApró",
+   "title": "Ubiquiti unifi UK Ultra kültéri Access Point Új",
+   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_uk_ultra_kulteri_access_point_uj/friss.html",
+   "price": "29 000 Ft",
+   "on_hold": false,
+   "location": "Budapest, Győr, Pusztaszabolcs",
+   "posted": "ma 21:03",
+   "category": "Access point",
+   "last_seen": "2026-11-28 22:59",
+   "first_seen": "2026-11-28 22:59",
+   "notified": false,
+   "is_new": true
+  },
   {
    "id": "hva-7818489",
    "source": "HardverApró",
@@ -27,7 +42,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 19:58",
    "category": "Access point",
-   "last_seen": "2026-11-28 20:11",
+   "last_seen": "2026-11-28 22:59",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -117,7 +132,7 @@
    "location": "XXI. kerület",
    "posted": "2026-11-23",
    "category": "Access point",
-   "last_seen": "2026-11-28 20:11",
+   "last_seen": "2026-11-28 22:59",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -237,7 +252,7 @@
    "location": "VIII. kerület",
    "posted": "2026-11-15",
    "category": "Switch",
-   "last_seen": "2026-11-28 20:11",
+   "last_seen": "2026-11-28 22:59",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
