@@ -1,8 +1,8 @@
 # UniFi access points & switches
 
-Last update: **2026-11-30 17:57** (Budapest time) · 18 listings · 🆕 = new in the last run
+Last update: **2026-11-30 23:29** (Budapest time) · 17 listings · 🆕 = new in the last run
 
-## Access point (11)
+## Access point (10)
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
@@ -15,7 +15,6 @@ Last update: **2026-11-30 17:57** (Budapest time) · 18 listings · 🆕 = new i
 |  | [Unifi Ubiquiti U6 LR](https://hardverapro.hu/apro/unifi_ubiquiti_lr_6/friss.html) | 40 000 Ft (on hold) | Kiskunhalas | HardverApró | ma 08:00 |
 |  | [Eladó bontatlan Unifi U6 Mesh](https://hardverapro.hu/apro/elado_bontatlan_unifi_u6_mesh/friss.html) | 50 000 Ft | Adony, XI. kerület | HardverApró | 2026-10-16 |
 |  | [Ubiquiti UniFi Express 6 (UX) - Wi-Fi 6 Cloud Gateway / AP](https://hardverapro.hu/apro/ubiquiti_unifi_express_6_ux_wi-fi_6_cloud_gateway/friss.html) | 40 000 Ft | Székesfehérvár, Várpalota, Veszprém | HardverApró | 2026-11-15 |
-|  | [Ubiquiti UniFi U6 Pro Wi-Fi 6 Access Point + ajándék PoE adapter](https://hardverapro.hu/apro/ubiquiti_unifi_u6_pro_wi-fi_6_access_point_ajandek/friss.html) | 38 000 Ft | Szeged | HardverApró | ma 20:02 |
 |  | [Új Original dobozos Ubiquiti UniFi UAP-AC-LR](https://hardverapro.hu/apro/uj_original_dobozos_ubiquiti_unifi_uap-ac-lr/friss.html) | 29 000 Ft (on hold) | Nyírbátor | HardverApró | ma 12:00 |
 
 ## Switch (7)
@@ -27,5 +26,5 @@ Last update: **2026-11-30 17:57** (Budapest time) · 18 listings · 🆕 = new i
 |  | [Ubiquiti Networks ES-24-500W 24 Port PoE Switch](https://hardverapro.hu/apro/ubiquiti_networks_es-24-500w_24_port_poe_switch/friss.html) | 35 000 Ft | XXI. kerület | HardverApró | tegnap 14:34 |
 |  | [Új, Bontatlan Ubiquiti UniFi USW-Industrial Switch (430W PoE++, 2 év garancia)](https://hardverapro.hu/apro/uj_bontatlan_ubiquiti_unifi_usw-industrial_switch/friss.html) | 199 990 Ft | IX. kerület, XXI. kerület | HardverApró | ma 08:00 |
 |  | [Unifi US-48 switch](https://hardverapro.hu/apro/unifi_us-48_switch_hibatlan_tesztelve/friss.html) | 69 990 Ft | Budapest, Lajosmizse, Nagykőrös | HardverApró | tegnap 18:46 |
-|  | [Ubiquiti UniFi csomag - US-48, Cloud Key Gen2 Plus 2TB + rack - egyben, 100000Ft+ÁFA](https://hardverapro.hu/apro/ubiquiti_unifi_csomag_us-16-150w_us-48_cloud_key_g/friss.html) | 127 000 Ft | VIII. kerület | HardverApró | 2026-11-15 |
+|  | [Ubiquiti UniFi csomag - US-48, Cloud Key Gen2 Plus 2TB + rack - egyben, 100000Ft+ÁFA](https://hardverapro.hu/apro/ubiquiti_unifi_csomag_us-16-150w_us-48_cloud_key_g/friss.html) | 127 000 Ft | VIII. kerület | HardverApró | ma 20:24 |
 |  | [Ubiquiti / Unifi USW-Enterprise-8-PoE switch](https://hardverapro.hu/apro/ubiquiti_unifi_usw-enterprise-8-poe_switch/friss.html) | 110 000 Ft | Ajka, Veszprém | HardverApró | ma 08:07 |
