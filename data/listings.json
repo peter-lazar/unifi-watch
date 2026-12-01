@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 10:57",
+ "updated": "2026-12-01 16:57",
  "last_push_day": "2026-11-29",
  "listings": [
   {
@@ -12,7 +12,7 @@
    "location": "Budapest, Győr, Pusztaszabolcs",
    "posted": "2026-11-29",
    "category": "Access point",
-   "last_seen": "2026-12-01 10:57",
+   "last_seen": "2026-12-01 16:57",
    "first_seen": "2026-11-28 22:59",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 06:52",
    "category": "Access point",
-   "last_seen": "2026-12-01 10:57",
+   "last_seen": "2026-12-01 16:57",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -132,7 +132,7 @@
    "location": "XXI. kerület",
    "posted": "ma 08:06",
    "category": "Access point",
-   "last_seen": "2026-12-01 10:57",
+   "last_seen": "2026-12-01 16:57",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -183,21 +183,6 @@
    "is_new": false
   },
   {
-   "id": "hva-7791468",
-   "source": "HardverApró",
-   "title": "Új, Bontatlan Ubiquiti UniFi USW-Industrial Switch (430W PoE++, 2 év garancia)",
-   "url": "https://hardverapro.hu/apro/uj_bontatlan_ubiquiti_unifi_usw-industrial_switch/friss.html",
-   "price": "199 990 Ft",
-   "on_hold": false,
-   "location": "IX. kerület, XXI. kerület",
-   "posted": "ma 08:00",
-   "category": "Switch",
-   "last_seen": "2026-11-10 11:35",
-   "first_seen": "2026-11-10 07:39",
-   "is_new": false,
-   "notified": true
-  },
-  {
    "id": "hva-7743247",
    "source": "HardverApró",
    "title": "Új Original dobozos Ubiquiti UniFi UAP-AC-LR",
@@ -237,7 +222,7 @@
    "location": "VIII. kerület",
    "posted": "tegnap 20:24",
    "category": "Switch",
-   "last_seen": "2026-12-01 10:57",
+   "last_seen": "2026-12-01 16:57",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
