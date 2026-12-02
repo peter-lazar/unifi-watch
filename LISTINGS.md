@@ -1,6 +1,6 @@
 # UniFi access points & switches
 
-Last update: **2026-12-02 00:54** (Budapest time) · 16 listings · 🆕 = new in the last run
+Last update: **2026-12-02 07:51** (Budapest time) · 16 listings · 🆕 = new in the last run
 
 ## Access point (10)
 
