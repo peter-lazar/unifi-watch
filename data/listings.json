@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-02 07:51",
- "last_push_day": "2026-12-01",
+ "updated": "2026-12-02 11:54",
+ "last_push_day": "2026-12-02",
  "listings": [
+  {
+   "id": "hva-7828188",
+   "source": "HardverApró",
+   "title": "Unifi US-48 switch",
+   "url": "https://hardverapro.hu/apro/unifi_us-48_switch_4/friss.html",
+   "price": "67 990 Ft",
+   "on_hold": false,
+   "location": "Kecskemét, Lajosmizse, Nagykőrös",
+   "posted": "ma 11:52",
+   "category": "Switch",
+   "last_seen": "2026-12-02 11:54",
+   "first_seen": "2026-12-02 11:54",
+   "notified": true,
+   "is_new": true
+  },
   {
    "id": "hva-7822444",
    "source": "HardverApró",
@@ -40,9 +55,9 @@
    "price": "35 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "tegnap 18:07",
+   "posted": "ma 08:19",
    "category": "Access point",
-   "last_seen": "2026-12-02 07:51",
+   "last_seen": "2026-12-02 11:54",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -132,7 +147,7 @@
    "location": "XXI. kerület",
    "posted": "tegnap 08:06",
    "category": "Access point",
-   "last_seen": "2026-12-02 07:51",
+   "last_seen": "2026-12-02 11:54",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -222,7 +237,7 @@
    "location": "VIII. kerület",
    "posted": "2026-11-30",
    "category": "Switch",
-   "last_seen": "2026-12-02 07:51",
+   "last_seen": "2026-12-02 11:54",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
