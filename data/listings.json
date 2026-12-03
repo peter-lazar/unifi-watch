@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-03 18:15",
- "last_push_day": "2026-12-02",
+ "updated": "2026-12-03 20:33",
+ "last_push_day": "2026-12-03",
  "listings": [
+  {
+   "id": "hva-7830385",
+   "source": "HardverApró",
+   "title": "Ubiquiti USW-Pro-Max-16-PoE Switch",
+   "url": "https://hardverapro.hu/apro/ubiquiti_usw-pro-max-16-poe_switch/friss.html",
+   "price": "130 000 Ft",
+   "on_hold": false,
+   "location": "Zalaegerszeg",
+   "posted": "ma 18:35",
+   "category": "Switch",
+   "last_seen": "2026-12-03 20:33",
+   "first_seen": "2026-12-03 20:33",
+   "notified": true,
+   "is_new": true
+  },
   {
    "id": "hva-7828188",
    "source": "HardverApró",
@@ -57,7 +72,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 17:20",
    "category": "Access point",
-   "last_seen": "2026-12-03 18:15",
+   "last_seen": "2026-12-03 20:33",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -147,7 +162,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-03 18:15",
+   "last_seen": "2026-12-03 20:33",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -237,7 +252,7 @@
    "location": "VIII. kerület",
    "posted": "2026-11-30",
    "category": "Switch",
-   "last_seen": "2026-12-03 18:15",
+   "last_seen": "2026-12-03 20:33",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
