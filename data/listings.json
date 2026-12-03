@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 03:08",
+ "updated": "2026-12-03 06:05",
  "last_push_day": "2026-12-02",
  "listings": [
   {
@@ -57,7 +57,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "tegnap 19:10",
    "category": "Access point",
-   "last_seen": "2026-12-03 03:08",
+   "last_seen": "2026-12-03 06:05",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -147,7 +147,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-03 03:08",
+   "last_seen": "2026-12-03 06:05",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -237,7 +237,7 @@
    "location": "VIII. kerület",
    "posted": "2026-11-30",
    "category": "Switch",
-   "last_seen": "2026-12-03 03:08",
+   "last_seen": "2026-12-03 06:05",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
