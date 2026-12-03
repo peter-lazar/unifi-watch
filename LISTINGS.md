@@ -1,6 +1,6 @@
 # UniFi access points & switches
 
-Last update: **2026-12-03 12:28** (Budapest time) · 17 listings · 🆕 = new in the last run
+Last update: **2026-12-03 16:04** (Budapest time) · 17 listings · 🆕 = new in the last run
 
 ## Access point (10)
 
@@ -21,7 +21,7 @@ Last update: **2026-12-03 12:28** (Budapest time) · 17 listings · 🆕 = new i
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
-|  | [Unifi US-48 switch](https://hardverapro.hu/apro/unifi_us-48_switch_4/friss.html) | 67 990 Ft | Kecskemét, Lajosmizse, Nagykőrös | HardverApró | ma 11:52 |
+|  | [Unifi US-48 switch](https://hardverapro.hu/apro/unifi_us-48_switch_4/friss.html) | 67 990 Ft | Kecskemét, Lajosmizse, Nagykőrös | HardverApró | ma 13:17 |
 |  | [Ubiquiti Unifi Switch Pro 24 - Gigabit PoE Switch](https://hardverapro.hu/apro/ubiquiti_unifi_switch_pro_24_gigabit_poe_switch/friss.html) | 190 000 Ft | XIII. kerület | HardverApró | ma 11:34 |
 |  | [UniFi Switch Pro 24 (USW-Pro-24, Gen2)](https://hardverapro.hu/apro/unifi_switch_pro_24_usw-pro-24_gen2_2/friss.html) | 99 000 Ft | VIII. kerület, XI. kerület | HardverApró | ma 13:28 |
 |  | [Ubiquiti Networks ES-24-500W 24 Port PoE Switch](https://hardverapro.hu/apro/ubiquiti_networks_es-24-500w_24_port_poe_switch/friss.html) | 35 000 Ft | XXI. kerület | HardverApró | tegnap 14:34 |
