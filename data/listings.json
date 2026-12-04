@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 11:40",
+ "updated": "2026-12-04 18:54",
  "last_push_day": "2026-12-03",
  "listings": [
   {
@@ -70,9 +70,9 @@
    "price": "35 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "ma 06:50",
+   "posted": "ma 17:27",
    "category": "Access point",
-   "last_seen": "2026-12-04 11:40",
+   "last_seen": "2026-12-04 18:54",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -162,7 +162,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-04 11:40",
+   "last_seen": "2026-12-04 18:54",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -252,7 +252,7 @@
    "location": "VIII. kerület",
    "posted": "2026-11-30",
    "category": "Switch",
-   "last_seen": "2026-12-04 11:40",
+   "last_seen": "2026-12-04 18:54",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
