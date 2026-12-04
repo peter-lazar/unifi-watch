@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-04 18:54",
- "last_push_day": "2026-12-03",
+ "updated": "2026-12-04 21:51",
+ "last_push_day": "2026-12-04",
  "listings": [
+  {
+   "id": "hva-7831995",
+   "source": "HardverApró",
+   "title": "Ubiquiti UniFi nanoHD access point (WiFi 5, 4x4 MU-MIMO, PoE injektorral)",
+   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_nanohd_access_point_wifi_5_4x4_mu-m/friss.html",
+   "price": "25 900 Ft",
+   "on_hold": false,
+   "location": "Debrecen",
+   "posted": "ma 19:52",
+   "category": "Access point",
+   "last_seen": "2026-12-04 21:51",
+   "first_seen": "2026-12-04 21:51",
+   "notified": true,
+   "is_new": true
+  },
   {
    "id": "hva-7830385",
    "source": "HardverApró",
@@ -72,7 +87,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 17:27",
    "category": "Access point",
-   "last_seen": "2026-12-04 18:54",
+   "last_seen": "2026-12-04 21:51",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -162,7 +177,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-04 18:54",
+   "last_seen": "2026-12-04 21:51",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -252,7 +267,7 @@
    "location": "VIII. kerület",
    "posted": "2026-11-30",
    "category": "Switch",
-   "last_seen": "2026-12-04 18:54",
+   "last_seen": "2026-12-04 21:51",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
