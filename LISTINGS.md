@@ -1,12 +1,13 @@
 # UniFi access points & switches
 
-Last update: **2026-12-04 21:51** (Budapest time) · 19 listings · 🆕 = new in the last run
+Last update: **2026-12-04 23:28** (Budapest time) · 20 listings · 🆕 = new in the last run
 
-## Access point (11)
+## Access point (12)
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
-| 🆕 | [Ubiquiti UniFi nanoHD access point (WiFi 5, 4x4 MU-MIMO, PoE injektorral)](https://hardverapro.hu/apro/ubiquiti_unifi_nanohd_access_point_wifi_5_4x4_mu-m/friss.html) | 25 900 Ft | Debrecen | HardverApró | ma 19:52 |
+| 🆕 | [Ubiquiti AC LR AP + Poe adapter](https://hardverapro.hu/apro/ubiquiti_ac_lr_ap_poe_adapter/friss.html) | 24 990 Ft | Budapest | HardverApró | ma 22:14 |
+|  | [Ubiquiti UniFi nanoHD access point (WiFi 5, 4x4 MU-MIMO, PoE injektorral)](https://hardverapro.hu/apro/ubiquiti_unifi_nanohd_access_point_wifi_5_4x4_mu-m/friss.html) | 25 900 Ft | Debrecen | HardverApró | ma 19:52 |
 |  | [Ubiquiti unifi UK Ultra kültéri Access Point Új](https://hardverapro.hu/apro/ubiquiti_unifi_uk_ultra_kulteri_access_point_uj/friss.html) | 29 000 Ft (on hold) | Budapest, Győr, Pusztaszabolcs | HardverApró | 2026-11-29 |
 |  | [Ubiquiti UAP-AC-PRO - bontatlan csomagolás](https://hardverapro.hu/apro/ubiquiti_uap-ac-pro_bontatlan_csomagolas/friss.html) | 35 000 Ft | I. kerület, XVI. kerület, Pécel | HardverApró | ma 17:27 |
 |  | [Új Original dobozos Ubiquiti UniFi U7 Pro](https://hardverapro.hu/apro/uj_original_dobozos_ubiquiti_unifi_u7_pro/friss.html) | 55 000 Ft (on hold) | I. kerület, XVI. kerület, Pécel | HardverApró | 2026-11-22 |
