@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05 03:55",
- "last_push_day": "2026-12-04",
+ "updated": "2026-12-05 08:35",
+ "last_push_day": "2026-12-05",
  "listings": [
   {
    "id": "hva-7832184",
@@ -10,11 +10,11 @@
    "price": "24 990 Ft",
    "on_hold": false,
    "location": "Budapest",
-   "posted": "ma 00:18",
+   "posted": "ma 04:18",
    "category": "Access point",
-   "last_seen": "2026-12-05 03:55",
+   "last_seen": "2026-12-05 08:35",
    "first_seen": "2026-12-04 23:28",
-   "notified": false,
+   "notified": true,
    "is_new": true
   },
   {
@@ -25,9 +25,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "tegnap 19:52",
+   "posted": "ma 07:02",
    "category": "Access point",
-   "last_seen": "2026-12-05 03:55",
+   "last_seen": "2026-12-05 08:35",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -100,9 +100,9 @@
    "price": "35 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "tegnap 17:27",
+   "posted": "ma 08:27",
    "category": "Access point",
-   "last_seen": "2026-12-05 03:55",
+   "last_seen": "2026-12-05 08:35",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -192,7 +192,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-05 03:55",
+   "last_seen": "2026-12-05 08:35",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -282,7 +282,7 @@
    "location": "VIII. kerület",
    "posted": "2026-11-30",
    "category": "Switch",
-   "last_seen": "2026-12-05 03:55",
+   "last_seen": "2026-12-05 08:35",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
