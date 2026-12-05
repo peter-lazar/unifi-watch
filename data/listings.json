@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-05 15:24",
+ "updated": "2026-12-05 18:56",
  "last_push_day": "2026-12-05",
  "listings": [
+  {
+   "id": "hva-7833294",
+   "source": "HardverApró",
+   "title": "Unifi U6-Lite",
+   "url": "https://hardverapro.hu/apro/unifi_u6-lite_3/friss.html",
+   "price": "20 000 Ft",
+   "on_hold": false,
+   "location": "Veszprém",
+   "posted": "ma 17:19",
+   "category": "Access point",
+   "last_seen": "2026-12-05 18:56",
+   "first_seen": "2026-12-05 18:56",
+   "notified": true,
+   "is_new": true
+  },
+  {
+   "id": "hva-7833424",
+   "source": "HardverApró",
+   "title": "UniFi 48V/0.32A PoE Injektor U5, U6, U6+ Access Pointokhoz",
+   "url": "https://hardverapro.hu/apro/unifi_48v_0_32a_poe_injektor_u5_u6_u6_access_point/friss.html",
+   "price": "3 000 Ft",
+   "on_hold": false,
+   "location": "IV. kerület, XIV. kerület, XV. kerület",
+   "posted": "ma 18:50",
+   "category": "Access point",
+   "last_seen": "2026-12-05 18:56",
+   "first_seen": "2026-12-05 18:56",
+   "notified": true,
+   "is_new": true
+  },
   {
    "id": "hva-7832763",
    "source": "HardverApró",
@@ -27,7 +57,7 @@
    "location": "Budapest",
    "posted": "ma 04:18",
    "category": "Access point",
-   "last_seen": "2026-12-05 15:24",
+   "last_seen": "2026-12-05 18:56",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -42,7 +72,7 @@
    "location": "Debrecen",
    "posted": "ma 13:52",
    "category": "Access point",
-   "last_seen": "2026-12-05 15:24",
+   "last_seen": "2026-12-05 18:56",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -117,7 +147,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 15:00",
    "category": "Access point",
-   "last_seen": "2026-12-05 15:24",
+   "last_seen": "2026-12-05 18:56",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -207,7 +237,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-05 15:24",
+   "last_seen": "2026-12-05 18:56",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -297,7 +327,7 @@
    "location": "VIII. kerület",
    "posted": "2026-11-30",
    "category": "Switch",
-   "last_seen": "2026-12-05 15:24",
+   "last_seen": "2026-12-05 18:56",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
