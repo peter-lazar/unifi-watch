@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 12:52",
+ "updated": "2026-12-05 15:24",
  "last_push_day": "2026-12-05",
  "listings": [
   {
@@ -12,10 +12,10 @@
    "location": "Sopron",
    "posted": "ma 12:22",
    "category": "Switch",
-   "last_seen": "2026-12-05 12:52",
+   "last_seen": "2026-12-05 15:24",
    "first_seen": "2026-12-05 12:52",
    "notified": true,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "hva-7832184",
@@ -27,7 +27,7 @@
    "location": "Budapest",
    "posted": "ma 04:18",
    "category": "Access point",
-   "last_seen": "2026-12-05 12:52",
+   "last_seen": "2026-12-05 15:24",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -40,9 +40,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 07:02",
+   "posted": "ma 13:52",
    "category": "Access point",
-   "last_seen": "2026-12-05 12:52",
+   "last_seen": "2026-12-05 15:24",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -115,9 +115,9 @@
    "price": "35 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "ma 08:27",
+   "posted": "ma 15:00",
    "category": "Access point",
-   "last_seen": "2026-12-05 12:52",
+   "last_seen": "2026-12-05 15:24",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -207,7 +207,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-05 12:52",
+   "last_seen": "2026-12-05 15:24",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -297,7 +297,7 @@
    "location": "VIII. kerület",
    "posted": "2026-11-30",
    "category": "Switch",
-   "last_seen": "2026-12-05 12:52",
+   "last_seen": "2026-12-05 15:24",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
