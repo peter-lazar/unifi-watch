@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 15:27",
+ "updated": "2026-12-06 18:50",
  "last_push_day": "2026-12-06",
  "listings": [
   {
@@ -12,7 +12,7 @@
    "location": "XXII. kerület, Győr, Pusztaszabolcs",
    "posted": "ma 10:09",
    "category": "Access point",
-   "last_seen": "2026-12-06 15:27",
+   "last_seen": "2026-12-06 18:50",
    "first_seen": "2026-12-06 12:48",
    "notified": true,
    "is_new": false
@@ -25,9 +25,9 @@
    "price": "84 990 Ft",
    "on_hold": false,
    "location": "Hévíz",
-   "posted": "ma 14:06",
+   "posted": "ma 18:31",
    "category": "Switch",
-   "last_seen": "2026-12-06 15:27",
+   "last_seen": "2026-12-06 18:50",
    "first_seen": "2026-12-05 21:29",
    "notified": true,
    "is_new": false
@@ -40,9 +40,9 @@
    "price": "20 000 Ft",
    "on_hold": false,
    "location": "Veszprém",
-   "posted": "ma 12:32",
+   "posted": "ma 15:30",
    "category": "Access point",
-   "last_seen": "2026-12-06 15:27",
+   "last_seen": "2026-12-06 18:50",
    "first_seen": "2026-12-05 18:56",
    "notified": true,
    "is_new": false
@@ -85,9 +85,9 @@
    "price": "24 990 Ft",
    "on_hold": false,
    "location": "Budapest",
-   "posted": "ma 13:22",
+   "posted": "ma 16:24",
    "category": "Access point",
-   "last_seen": "2026-12-06 15:27",
+   "last_seen": "2026-12-06 18:50",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -100,9 +100,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 07:24",
+   "posted": "ma 17:14",
    "category": "Access point",
-   "last_seen": "2026-12-06 15:27",
+   "last_seen": "2026-12-06 18:50",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -130,9 +130,9 @@
    "price": "67 990 Ft",
    "on_hold": false,
    "location": "Kecskemét, Lajosmizse, Nagykőrös",
-   "posted": "ma 13:17",
+   "posted": "ma 15:40",
    "category": "Switch",
-   "last_seen": "2026-12-03 18:15",
+   "last_seen": "2026-12-06 18:50",
    "first_seen": "2026-12-02 11:54",
    "notified": true,
    "is_new": false
@@ -175,9 +175,9 @@
    "price": "35 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "ma 10:28",
+   "posted": "ma 18:39",
    "category": "Access point",
-   "last_seen": "2026-12-06 15:27",
+   "last_seen": "2026-12-06 18:50",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -267,7 +267,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-06 15:27",
+   "last_seen": "2026-12-06 18:50",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
