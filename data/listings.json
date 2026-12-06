@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 01:09",
+ "updated": "2026-12-06 03:22",
  "last_push_day": "2026-12-05",
  "listings": [
   {
@@ -12,7 +12,7 @@
    "location": "Hévíz",
    "posted": "tegnap 22:05",
    "category": "Switch",
-   "last_seen": "2026-12-06 01:09",
+   "last_seen": "2026-12-06 03:22",
    "first_seen": "2026-12-05 21:29",
    "notified": true,
    "is_new": false
@@ -27,7 +27,7 @@
    "location": "Veszprém",
    "posted": "tegnap 17:19",
    "category": "Access point",
-   "last_seen": "2026-12-06 01:09",
+   "last_seen": "2026-12-06 03:22",
    "first_seen": "2026-12-05 18:56",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "IV. kerület, XIV. kerület, XV. kerület",
    "posted": "tegnap 18:50",
    "category": "Access point",
-   "last_seen": "2026-12-06 01:09",
+   "last_seen": "2026-12-06 03:22",
    "first_seen": "2026-12-05 18:56",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "Budapest",
    "posted": "tegnap 04:18",
    "category": "Access point",
-   "last_seen": "2026-12-06 01:09",
+   "last_seen": "2026-12-06 03:22",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "Debrecen",
    "posted": "tegnap 22:11",
    "category": "Access point",
-   "last_seen": "2026-12-06 01:09",
+   "last_seen": "2026-12-06 03:22",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -162,7 +162,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "tegnap 22:00",
    "category": "Access point",
-   "last_seen": "2026-12-06 01:09",
+   "last_seen": "2026-12-06 03:22",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -252,7 +252,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-06 01:09",
+   "last_seen": "2026-12-06 03:22",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -342,7 +342,7 @@
    "location": "VIII. kerület",
    "posted": "2026-11-30",
    "category": "Switch",
-   "last_seen": "2026-12-06 01:09",
+   "last_seen": "2026-12-06 03:22",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
