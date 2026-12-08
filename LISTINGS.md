@@ -1,6 +1,6 @@
 # UniFi access points & switches
 
-Last update: **2026-12-08 15:19** (Budapest time) · 23 listings · 🆕 = new in the last run
+Last update: **2026-12-08 17:46** (Budapest time) · 23 listings · 🆕 = new in the last run
 
 ## Access point (14)
 
@@ -10,9 +10,9 @@ Last update: **2026-12-08 15:19** (Budapest time) · 23 listings · 🆕 = new i
 |  | [Unifi U6-Lite](https://hardverapro.hu/apro/unifi_u6-lite_3/friss.html) | 20 000 Ft | Veszprém | HardverApró | ma 09:54 |
 |  | [UniFi 48V/0.32A PoE Injektor U5, U6, U6+ Access Pointokhoz](https://hardverapro.hu/apro/unifi_48v_0_32a_poe_injektor_u5_u6_u6_access_point/friss.html) | 3 000 Ft | IV. kerület, XIV. kerület, XV. kerület | HardverApró | tegnap 18:50 |
 |  | [Ubiquiti AC LR AP + Poe adapter](https://hardverapro.hu/apro/ubiquiti_ac_lr_ap_poe_adapter/friss.html) | 24 990 Ft | Budapest | HardverApró | ma 14:53 |
-|  | [Ubiquiti UniFi nanoHD access point (WiFi 5, 4x4 MU-MIMO, PoE injektorral)](https://hardverapro.hu/apro/ubiquiti_unifi_nanohd_access_point_wifi_5_4x4_mu-m/friss.html) | 25 900 Ft | Debrecen | HardverApró | ma 07:23 |
+|  | [Ubiquiti UniFi nanoHD access point (WiFi 5, 4x4 MU-MIMO, PoE injektorral)](https://hardverapro.hu/apro/ubiquiti_unifi_nanohd_access_point_wifi_5_4x4_mu-m/friss.html) | 25 900 Ft | Debrecen | HardverApró | ma 17:11 |
 |  | [Ubiquiti unifi UK Ultra kültéri Access Point Új](https://hardverapro.hu/apro/ubiquiti_unifi_uk_ultra_kulteri_access_point_uj/friss.html) | 29 000 Ft (on hold) | Budapest, Győr, Pusztaszabolcs | HardverApró | 2026-11-29 |
-|  | [Ubiquiti UAP-AC-PRO - bontatlan csomagolás](https://hardverapro.hu/apro/ubiquiti_uap-ac-pro_bontatlan_csomagolas/friss.html) | 35 000 Ft | I. kerület, XVI. kerület, Pécel | HardverApró | ma 08:55 |
+|  | [Ubiquiti UAP-AC-PRO - bontatlan csomagolás](https://hardverapro.hu/apro/ubiquiti_uap-ac-pro_bontatlan_csomagolas/friss.html) | 35 000 Ft | I. kerület, XVI. kerület, Pécel | HardverApró | ma 17:44 |
 |  | [Új Original dobozos Ubiquiti UniFi U7 Pro](https://hardverapro.hu/apro/uj_original_dobozos_ubiquiti_unifi_u7_pro/friss.html) | 55 000 Ft (on hold) | I. kerület, XVI. kerület, Pécel | HardverApró | 2026-11-22 |
 |  | [UniFi AC Mesh (UAP-AC-M) új, bontatlan](https://hardverapro.hu/apro/unifi_ac_mesh_uap-ac-m_uj_bontatlan/friss.html) | 30 000 Ft (on hold) | Kecskemét | HardverApró | 2026-11-22 |
 |  | [Ubiquiti AmpliFi Alien Wi-Fi 6 Mesh Router AFI-ALN-R 4 Gigabit LAN](https://hardverapro.hu/apro/ubiquiti_amplifi_alien_wi-fi_6_mesh_router_afi-aln/friss.html) | 40 000 Ft | Budapest, XXII. kerület | HardverApró | ma 11:13 |
