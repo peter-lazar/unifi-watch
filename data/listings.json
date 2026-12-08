@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 07:07",
+ "updated": "2026-12-08 08:08",
  "last_push_day": "2026-12-06",
  "listings": [
   {
@@ -12,7 +12,7 @@
    "location": "XXII. kerület, Győr, Pusztaszabolcs",
    "posted": "tegnap 09:22",
    "category": "Access point",
-   "last_seen": "2026-12-08 07:07",
+   "last_seen": "2026-12-08 08:08",
    "first_seen": "2026-12-06 12:48",
    "notified": true,
    "is_new": false
@@ -27,7 +27,7 @@
    "location": "Hévíz",
    "posted": "tegnap 20:19",
    "category": "Switch",
-   "last_seen": "2026-12-08 07:07",
+   "last_seen": "2026-12-08 08:08",
    "first_seen": "2026-12-05 21:29",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "Veszprém",
    "posted": "2026-12-06",
    "category": "Access point",
-   "last_seen": "2026-12-08 07:07",
+   "last_seen": "2026-12-08 08:08",
    "first_seen": "2026-12-05 18:56",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "Budapest",
    "posted": "tegnap 19:53",
    "category": "Access point",
-   "last_seen": "2026-12-08 07:07",
+   "last_seen": "2026-12-08 08:08",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -100,9 +100,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "tegnap 22:10",
+   "posted": "ma 07:23",
    "category": "Access point",
-   "last_seen": "2026-12-08 07:07",
+   "last_seen": "2026-12-08 08:08",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -177,7 +177,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "tegnap 14:44",
    "category": "Access point",
-   "last_seen": "2026-12-08 07:07",
+   "last_seen": "2026-12-08 08:08",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -267,7 +267,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-08 07:07",
+   "last_seen": "2026-12-08 08:08",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
