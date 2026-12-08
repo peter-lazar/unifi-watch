@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 11:51",
+ "updated": "2026-12-08 15:19",
  "last_push_day": "2026-12-06",
  "listings": [
   {
@@ -12,7 +12,7 @@
    "location": "XXII. kerület, Győr, Pusztaszabolcs",
    "posted": "tegnap 09:22",
    "category": "Access point",
-   "last_seen": "2026-12-08 11:51",
+   "last_seen": "2026-12-08 15:19",
    "first_seen": "2026-12-06 12:48",
    "notified": true,
    "is_new": false
@@ -25,9 +25,9 @@
    "price": "84 990 Ft",
    "on_hold": false,
    "location": "Hévíz",
-   "posted": "ma 09:00",
+   "posted": "ma 11:52",
    "category": "Switch",
-   "last_seen": "2026-12-08 11:51",
+   "last_seen": "2026-12-08 15:19",
    "first_seen": "2026-12-05 21:29",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "Veszprém",
    "posted": "ma 09:54",
    "category": "Access point",
-   "last_seen": "2026-12-08 11:51",
+   "last_seen": "2026-12-08 15:19",
    "first_seen": "2026-12-05 18:56",
    "notified": true,
    "is_new": false
@@ -70,9 +70,9 @@
    "price": "7 500 Ft",
    "on_hold": false,
    "location": "Sopron",
-   "posted": "ma 12:22",
+   "posted": "ma 15:17",
    "category": "Switch",
-   "last_seen": "2026-12-05 15:24",
+   "last_seen": "2026-12-08 15:19",
    "first_seen": "2026-12-05 12:52",
    "notified": true,
    "is_new": false
@@ -85,9 +85,9 @@
    "price": "24 990 Ft",
    "on_hold": false,
    "location": "Budapest",
-   "posted": "tegnap 19:53",
+   "posted": "ma 14:53",
    "category": "Access point",
-   "last_seen": "2026-12-08 11:51",
+   "last_seen": "2026-12-08 15:19",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -102,7 +102,7 @@
    "location": "Debrecen",
    "posted": "ma 07:23",
    "category": "Access point",
-   "last_seen": "2026-12-08 11:51",
+   "last_seen": "2026-12-08 15:19",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -132,7 +132,7 @@
    "location": "Kecskemét, Lajosmizse, Nagykőrös",
    "posted": "ma 09:36",
    "category": "Switch",
-   "last_seen": "2026-12-08 11:51",
+   "last_seen": "2026-12-08 15:19",
    "first_seen": "2026-12-02 11:54",
    "notified": true,
    "is_new": false
@@ -177,7 +177,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 08:55",
    "category": "Access point",
-   "last_seen": "2026-12-08 11:51",
+   "last_seen": "2026-12-08 15:19",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -267,7 +267,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-08 11:51",
+   "last_seen": "2026-12-08 15:19",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
@@ -343,21 +343,6 @@
    "posted": "2026-11-30",
    "category": "Switch",
    "last_seen": "2026-12-06 15:27",
-   "first_seen": "2026-11-06 22:37",
-   "notified": true,
-   "is_new": false
-  },
-  {
-   "id": "hva-7771085",
-   "source": "HardverApró",
-   "title": "Ubiquiti / Unifi USW-Enterprise-8-PoE switch",
-   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_usw-enterprise-8-poe_switch/friss.html",
-   "price": "110 000 Ft",
-   "on_hold": false,
-   "location": "Ajka, Veszprém",
-   "posted": "ma 08:07",
-   "category": "Switch",
-   "last_seen": "2026-11-17 14:22",
    "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
