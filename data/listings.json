@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09 17:33",
- "last_push_day": "2026-12-06",
+ "updated": "2026-12-09 19:59",
+ "last_push_day": "2026-12-09",
  "listings": [
   {
    "id": "hva-7834027",
@@ -10,9 +10,9 @@
    "price": "60 000 Ft",
    "on_hold": false,
    "location": "XXII. kerület, Győr, Pusztaszabolcs",
-   "posted": "ma 11:20",
+   "posted": "ma 18:42",
    "category": "Access point",
-   "last_seen": "2026-12-09 17:33",
+   "last_seen": "2026-12-09 19:59",
    "first_seen": "2026-12-06 12:48",
    "notified": true,
    "is_new": false
@@ -27,7 +27,7 @@
    "location": "Hévíz",
    "posted": "ma 13:22",
    "category": "Switch",
-   "last_seen": "2026-12-09 17:33",
+   "last_seen": "2026-12-09 19:59",
    "first_seen": "2026-12-05 21:29",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "Veszprém",
    "posted": "tegnap 09:54",
    "category": "Access point",
-   "last_seen": "2026-12-09 17:33",
+   "last_seen": "2026-12-09 19:59",
    "first_seen": "2026-12-05 18:56",
    "notified": true,
    "is_new": false
@@ -85,9 +85,9 @@
    "price": "24 990 Ft",
    "on_hold": false,
    "location": "Budapest",
-   "posted": "ma 14:04",
+   "posted": "ma 19:54",
    "category": "Access point",
-   "last_seen": "2026-12-09 17:33",
+   "last_seen": "2026-12-09 19:59",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -100,9 +100,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 10:56",
+   "posted": "ma 18:54",
    "category": "Access point",
-   "last_seen": "2026-12-09 17:33",
+   "last_seen": "2026-12-09 19:59",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -140,14 +140,14 @@
   {
    "id": "hva-7822444",
    "source": "HardverApró",
-   "title": "Ubiquiti unifi UK Ultra kültéri Access Point Új",
+   "title": "Ubiquiti unifi UK Ultra kültéri Access Point",
    "url": "https://hardverapro.hu/apro/ubiquiti_unifi_uk_ultra_kulteri_access_point_uj/friss.html",
-   "price": "29 000 Ft",
-   "on_hold": true,
+   "price": "26 000 Ft",
+   "on_hold": false,
    "location": "Budapest, Győr, Pusztaszabolcs",
-   "posted": "2026-11-29",
+   "posted": "ma 18:42",
    "category": "Access point",
-   "last_seen": "2026-12-01 16:57",
+   "last_seen": "2026-12-09 19:59",
    "first_seen": "2026-11-28 22:59",
    "notified": true,
    "is_new": false
@@ -177,7 +177,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 17:24",
    "category": "Access point",
-   "last_seen": "2026-12-09 17:33",
+   "last_seen": "2026-12-09 19:59",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -267,7 +267,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-09 17:33",
+   "last_seen": "2026-12-09 19:59",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
