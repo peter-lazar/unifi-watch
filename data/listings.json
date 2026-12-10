@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 10:43",
+ "updated": "2026-12-10 15:21",
  "last_push_day": "2026-12-09",
  "listings": [
   {
@@ -10,9 +10,9 @@
    "price": "60 000 Ft",
    "on_hold": false,
    "location": "XXII. kerület, Győr, Pusztaszabolcs",
-   "posted": "tegnap 18:42",
+   "posted": "ma 14:26",
    "category": "Access point",
-   "last_seen": "2026-12-10 10:43",
+   "last_seen": "2026-12-10 15:21",
    "first_seen": "2026-12-06 12:48",
    "notified": true,
    "is_new": false
@@ -27,7 +27,7 @@
    "location": "Hévíz",
    "posted": "ma 09:07",
    "category": "Switch",
-   "last_seen": "2026-12-10 10:43",
+   "last_seen": "2026-12-10 15:21",
    "first_seen": "2026-12-05 21:29",
    "notified": true,
    "is_new": false
@@ -85,9 +85,9 @@
    "price": "24 990 Ft",
    "on_hold": false,
    "location": "Budapest",
-   "posted": "tegnap 22:02",
+   "posted": "ma 12:44",
    "category": "Access point",
-   "last_seen": "2026-12-10 10:43",
+   "last_seen": "2026-12-10 15:21",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -100,9 +100,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 07:02",
+   "posted": "ma 11:28",
    "category": "Access point",
-   "last_seen": "2026-12-10 10:43",
+   "last_seen": "2026-12-10 15:21",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -145,9 +145,9 @@
    "price": "26 000 Ft",
    "on_hold": false,
    "location": "Budapest, Győr, Pusztaszabolcs",
-   "posted": "tegnap 18:42",
+   "posted": "ma 14:26",
    "category": "Access point",
-   "last_seen": "2026-12-10 10:43",
+   "last_seen": "2026-12-10 15:21",
    "first_seen": "2026-11-28 22:59",
    "notified": true,
    "is_new": false
@@ -175,9 +175,9 @@
    "price": "33 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "ma 08:13",
+   "posted": "ma 15:12",
    "category": "Access point",
-   "last_seen": "2026-12-10 10:43",
+   "last_seen": "2026-12-10 15:21",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -267,7 +267,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-10 10:43",
+   "last_seen": "2026-12-10 15:21",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
