@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 06:53",
+ "updated": "2026-12-11 08:36",
  "last_push_day": "2026-12-10",
  "listings": [
   {
@@ -10,9 +10,9 @@
    "price": "60 000 Ft",
    "on_hold": false,
    "location": "XXII. kerület, Győr, Pusztaszabolcs",
-   "posted": "tegnap 14:26",
+   "posted": "ma 07:42",
    "category": "Access point",
-   "last_seen": "2026-12-11 06:53",
+   "last_seen": "2026-12-11 08:36",
    "first_seen": "2026-12-06 12:48",
    "notified": true,
    "is_new": false
@@ -27,7 +27,7 @@
    "location": "Hévíz",
    "posted": "ma 06:49",
    "category": "Switch",
-   "last_seen": "2026-12-11 06:53",
+   "last_seen": "2026-12-11 08:36",
    "first_seen": "2026-12-05 21:29",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "Budapest",
    "posted": "tegnap 15:47",
    "category": "Access point",
-   "last_seen": "2026-12-11 06:53",
+   "last_seen": "2026-12-11 08:36",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -100,9 +100,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "tegnap 21:41",
+   "posted": "ma 07:07",
    "category": "Access point",
-   "last_seen": "2026-12-11 06:53",
+   "last_seen": "2026-12-11 08:36",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -145,9 +145,9 @@
    "price": "26 000 Ft",
    "on_hold": false,
    "location": "Budapest, Győr, Pusztaszabolcs",
-   "posted": "tegnap 14:26",
+   "posted": "ma 07:42",
    "category": "Access point",
-   "last_seen": "2026-12-11 06:53",
+   "last_seen": "2026-12-11 08:36",
    "first_seen": "2026-11-28 22:59",
    "notified": true,
    "is_new": false
@@ -175,9 +175,9 @@
    "price": "33 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "tegnap 18:39",
+   "posted": "ma 08:03",
    "category": "Access point",
-   "last_seen": "2026-12-11 06:53",
+   "last_seen": "2026-12-11 08:36",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -228,21 +228,6 @@
    "is_new": false
   },
   {
-   "id": "hva-7806884",
-   "source": "HardverApró",
-   "title": "Ubiquiti Networks ES-24-500W 24 Port PoE Switch",
-   "url": "https://hardverapro.hu/apro/ubiquiti_networks_es-24-500w_24_port_poe_switch/friss.html",
-   "price": "35 000 Ft",
-   "on_hold": false,
-   "location": "XXI. kerület",
-   "posted": "tegnap 14:34",
-   "category": "Switch",
-   "last_seen": "2026-11-20 07:18",
-   "first_seen": "2026-11-19 17:05",
-   "notified": true,
-   "is_new": false
-  },
-  {
    "id": "hva-7776184",
    "source": "HardverApró",
    "title": "Ubiquiti AmpliFi Alien Wi-Fi 6 Mesh Router AFI-ALN-R 4 Gigabit LAN",
@@ -267,7 +252,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-11 06:53",
+   "last_seen": "2026-12-11 08:36",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
