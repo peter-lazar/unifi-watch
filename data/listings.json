@@ -1,21 +1,36 @@
 {
- "updated": "2026-12-11 15:56",
+ "updated": "2026-12-11 20:27",
  "last_push_day": "2026-12-11",
  "listings": [
+  {
+   "id": "hva-7843204",
+   "source": "HardverApró",
+   "title": "ÚJ, bontatlan Ubiquiti UniFi U7-Lite (WiFi 7) Access Point eladó",
+   "url": "https://hardverapro.hu/apro/uj_bontatlan_ubiquiti_unifi_u7-lite_wifi_7_access/friss.html",
+   "price": "40 000 Ft",
+   "on_hold": false,
+   "location": "XIV. kerület",
+   "posted": "ma 16:41",
+   "category": "Access point",
+   "last_seen": "2026-12-11 20:27",
+   "first_seen": "2026-12-11 20:27",
+   "notified": true,
+   "is_new": true
+  },
   {
    "id": "hva-7842842",
    "source": "HardverApró",
    "title": "2 db Ubiquiti UniFi UAP-AC-LR AC Long Range Wi-Fi Access Point",
    "url": "https://hardverapro.hu/apro/2_db_ubiquiti_unifi_uap-ac-lr_ac_long_range_wi-fi/friss.html",
-   "price": "30 000 Ft",
+   "price": "28 000 Ft",
    "on_hold": false,
    "location": "Budapest",
-   "posted": "ma 13:26",
+   "posted": "ma 19:09",
    "category": "Access point",
-   "last_seen": "2026-12-11 15:56",
+   "last_seen": "2026-12-11 20:27",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "hva-7834027",
@@ -27,7 +42,7 @@
    "location": "XXII. kerület, Győr, Pusztaszabolcs",
    "posted": "ma 07:42",
    "category": "Access point",
-   "last_seen": "2026-12-11 15:56",
+   "last_seen": "2026-12-11 20:27",
    "first_seen": "2026-12-06 12:48",
    "notified": true,
    "is_new": false
@@ -40,9 +55,9 @@
    "price": "84 990 Ft",
    "on_hold": false,
    "location": "Hévíz",
-   "posted": "ma 06:49",
+   "posted": "ma 18:34",
    "category": "Switch",
-   "last_seen": "2026-12-11 10:16",
+   "last_seen": "2026-12-11 20:27",
    "first_seen": "2026-12-05 21:29",
    "notified": true,
    "is_new": false
@@ -102,7 +117,7 @@
    "location": "Budapest",
    "posted": "ma 13:30",
    "category": "Access point",
-   "last_seen": "2026-12-11 15:56",
+   "last_seen": "2026-12-11 20:27",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -117,7 +132,7 @@
    "location": "Debrecen",
    "posted": "ma 14:58",
    "category": "Access point",
-   "last_seen": "2026-12-11 15:56",
+   "last_seen": "2026-12-11 20:27",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -162,7 +177,7 @@
    "location": "Budapest, Győr, Pusztaszabolcs",
    "posted": "ma 07:42",
    "category": "Access point",
-   "last_seen": "2026-12-11 15:56",
+   "last_seen": "2026-12-11 20:27",
    "first_seen": "2026-11-28 22:59",
    "notified": true,
    "is_new": false
@@ -192,7 +207,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 08:03",
    "category": "Access point",
-   "last_seen": "2026-12-11 15:56",
+   "last_seen": "2026-12-11 20:27",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -269,21 +284,6 @@
    "category": "Access point",
    "last_seen": "2026-11-27 11:15",
    "first_seen": "2026-11-14 21:53",
-   "notified": true,
-   "is_new": false
-  },
-  {
-   "id": "hva-7767831",
-   "source": "HardverApró",
-   "title": "Ubiquiti UniFi Express 6 (UX) - Wi-Fi 6 Cloud Gateway / AP",
-   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_express_6_ux_wi-fi_6_cloud_gateway/friss.html",
-   "price": "40 000 Ft",
-   "on_hold": false,
-   "location": "Székesfehérvár, Várpalota, Veszprém",
-   "posted": "2026-11-15",
-   "category": "Access point",
-   "last_seen": "2026-11-20 17:00",
-   "first_seen": "2026-11-10 11:35",
    "notified": true,
    "is_new": false
   },
