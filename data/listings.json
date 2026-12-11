@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 03:34",
+ "updated": "2026-12-11 06:53",
  "last_push_day": "2026-12-10",
  "listings": [
   {
@@ -12,7 +12,7 @@
    "location": "XXII. kerület, Győr, Pusztaszabolcs",
    "posted": "tegnap 14:26",
    "category": "Access point",
-   "last_seen": "2026-12-11 03:34",
+   "last_seen": "2026-12-11 06:53",
    "first_seen": "2026-12-06 12:48",
    "notified": true,
    "is_new": false
@@ -25,9 +25,9 @@
    "price": "84 990 Ft",
    "on_hold": false,
    "location": "Hévíz",
-   "posted": "ma 03:22",
+   "posted": "ma 06:49",
    "category": "Switch",
-   "last_seen": "2026-12-11 03:34",
+   "last_seen": "2026-12-11 06:53",
    "first_seen": "2026-12-05 21:29",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "Budapest",
    "posted": "tegnap 15:47",
    "category": "Access point",
-   "last_seen": "2026-12-11 03:34",
+   "last_seen": "2026-12-11 06:53",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -102,7 +102,7 @@
    "location": "Debrecen",
    "posted": "tegnap 21:41",
    "category": "Access point",
-   "last_seen": "2026-12-11 03:34",
+   "last_seen": "2026-12-11 06:53",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -147,7 +147,7 @@
    "location": "Budapest, Győr, Pusztaszabolcs",
    "posted": "tegnap 14:26",
    "category": "Access point",
-   "last_seen": "2026-12-11 03:34",
+   "last_seen": "2026-12-11 06:53",
    "first_seen": "2026-11-28 22:59",
    "notified": true,
    "is_new": false
@@ -177,7 +177,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "tegnap 18:39",
    "category": "Access point",
-   "last_seen": "2026-12-11 03:34",
+   "last_seen": "2026-12-11 06:53",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -267,7 +267,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-11 03:34",
+   "last_seen": "2026-12-11 06:53",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
