@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-11 11:55",
- "last_push_day": "2026-12-10",
+ "updated": "2026-12-11 15:56",
+ "last_push_day": "2026-12-11",
  "listings": [
+  {
+   "id": "hva-7842842",
+   "source": "HardverApró",
+   "title": "2 db Ubiquiti UniFi UAP-AC-LR AC Long Range Wi-Fi Access Point",
+   "url": "https://hardverapro.hu/apro/2_db_ubiquiti_unifi_uap-ac-lr_ac_long_range_wi-fi/friss.html",
+   "price": "30 000 Ft",
+   "on_hold": false,
+   "location": "Budapest",
+   "posted": "ma 13:26",
+   "category": "Access point",
+   "last_seen": "2026-12-11 15:56",
+   "first_seen": "2026-12-11 15:56",
+   "notified": true,
+   "is_new": true
+  },
   {
    "id": "hva-7834027",
    "source": "HardverApró",
@@ -12,7 +27,7 @@
    "location": "XXII. kerület, Győr, Pusztaszabolcs",
    "posted": "ma 07:42",
    "category": "Access point",
-   "last_seen": "2026-12-11 11:55",
+   "last_seen": "2026-12-11 15:56",
    "first_seen": "2026-12-06 12:48",
    "notified": true,
    "is_new": false
@@ -70,9 +85,9 @@
    "price": "7 500 Ft",
    "on_hold": false,
    "location": "Sopron",
-   "posted": "tegnap 15:17",
+   "posted": "ma 14:02",
    "category": "Switch",
-   "last_seen": "2026-12-09 06:51",
+   "last_seen": "2026-12-11 15:56",
    "first_seen": "2026-12-05 12:52",
    "notified": true,
    "is_new": false
@@ -85,9 +100,9 @@
    "price": "24 990 Ft",
    "on_hold": false,
    "location": "Budapest",
-   "posted": "ma 09:39",
+   "posted": "ma 13:30",
    "category": "Access point",
-   "last_seen": "2026-12-11 11:55",
+   "last_seen": "2026-12-11 15:56",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -100,9 +115,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 07:07",
+   "posted": "ma 14:58",
    "category": "Access point",
-   "last_seen": "2026-12-11 11:55",
+   "last_seen": "2026-12-11 15:56",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -147,7 +162,7 @@
    "location": "Budapest, Győr, Pusztaszabolcs",
    "posted": "ma 07:42",
    "category": "Access point",
-   "last_seen": "2026-12-11 11:55",
+   "last_seen": "2026-12-11 15:56",
    "first_seen": "2026-11-28 22:59",
    "notified": true,
    "is_new": false
@@ -177,7 +192,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 08:03",
    "category": "Access point",
-   "last_seen": "2026-12-11 11:55",
+   "last_seen": "2026-12-11 15:56",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -228,21 +243,6 @@
    "is_new": false
   },
   {
-   "id": "hva-7776184",
-   "source": "HardverApró",
-   "title": "Ubiquiti AmpliFi Alien Wi-Fi 6 Mesh Router AFI-ALN-R 4 Gigabit LAN",
-   "url": "https://hardverapro.hu/apro/ubiquiti_amplifi_alien_wi-fi_6_mesh_router_afi-aln/friss.html",
-   "price": "40 000 Ft",
-   "on_hold": false,
-   "location": "Budapest, XXII. kerület",
-   "posted": "ma 11:13",
-   "category": "Access point",
-   "last_seen": "2026-11-20 14:25",
-   "first_seen": "2026-11-16 11:43",
-   "notified": true,
-   "is_new": false
-  },
-  {
    "id": "hva-7801336",
    "source": "HardverApró",
    "title": "Ubiquiti UniFi U6 Mesh Wi-Fi 6 Access Point + PoE injektor",
@@ -252,7 +252,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-01",
    "category": "Access point",
-   "last_seen": "2026-12-11 11:55",
+   "last_seen": "2026-12-11 15:56",
    "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
