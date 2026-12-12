@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 08:40",
+ "updated": "2026-12-12 10:39",
  "last_push_day": "2026-12-11",
  "listings": [
   {
@@ -12,7 +12,7 @@
    "location": "XIV. kerület",
    "posted": "tegnap 16:41",
    "category": "Access point",
-   "last_seen": "2026-12-12 08:40",
+   "last_seen": "2026-12-12 10:39",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -25,9 +25,9 @@
    "price": "25 000 Ft",
    "on_hold": false,
    "location": "Budapest",
-   "posted": "tegnap 23:09",
+   "posted": "ma 09:13",
    "category": "Access point",
-   "last_seen": "2026-12-12 08:40",
+   "last_seen": "2026-12-12 10:39",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "XXII. kerület, Győr, Pusztaszabolcs",
    "posted": "tegnap 07:42",
    "category": "Access point",
-   "last_seen": "2026-12-12 08:40",
+   "last_seen": "2026-12-12 10:39",
    "first_seen": "2026-12-06 12:48",
    "notified": true,
    "is_new": false
@@ -57,7 +57,7 @@
    "location": "Hévíz",
    "posted": "ma 07:16",
    "category": "Switch",
-   "last_seen": "2026-12-12 08:40",
+   "last_seen": "2026-12-12 10:39",
    "first_seen": "2026-12-05 21:29",
    "notified": true,
    "is_new": false
@@ -117,7 +117,7 @@
    "location": "Budapest",
    "posted": "tegnap 13:30",
    "category": "Access point",
-   "last_seen": "2026-12-12 08:40",
+   "last_seen": "2026-12-12 10:39",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -132,7 +132,7 @@
    "location": "Debrecen",
    "posted": "ma 07:00",
    "category": "Access point",
-   "last_seen": "2026-12-12 08:40",
+   "last_seen": "2026-12-12 10:39",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -162,7 +162,7 @@
    "location": "Kecskemét, Lajosmizse, Nagykőrös",
    "posted": "tegnap 22:45",
    "category": "Switch",
-   "last_seen": "2026-12-12 08:40",
+   "last_seen": "2026-12-12 10:39",
    "first_seen": "2026-12-02 11:54",
    "notified": true,
    "is_new": false
@@ -177,7 +177,7 @@
    "location": "Budapest, Győr, Pusztaszabolcs",
    "posted": "tegnap 07:42",
    "category": "Access point",
-   "last_seen": "2026-12-12 08:40",
+   "last_seen": "2026-12-12 10:39",
    "first_seen": "2026-11-28 22:59",
    "notified": true,
    "is_new": false
@@ -207,7 +207,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "tegnap 08:03",
    "category": "Access point",
-   "last_seen": "2026-12-12 08:40",
+   "last_seen": "2026-12-12 10:39",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
