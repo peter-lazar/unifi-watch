@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13 18:32",
- "last_push_day": "2026-12-12",
+ "updated": "2026-12-13 20:57",
+ "last_push_day": "2026-12-13",
  "listings": [
   {
    "id": "hva-7843204",
@@ -12,7 +12,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-13 18:32",
+   "last_seen": "2026-12-13 20:57",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -27,7 +27,7 @@
    "location": "Budapest",
    "posted": "ma 12:57",
    "category": "Access point",
-   "last_seen": "2026-12-13 18:32",
+   "last_seen": "2026-12-13 20:57",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -130,9 +130,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 17:36",
+   "posted": "ma 19:34",
    "category": "Access point",
-   "last_seen": "2026-12-13 18:32",
+   "last_seen": "2026-12-13 20:57",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -207,7 +207,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "tegnap 19:03",
    "category": "Access point",
-   "last_seen": "2026-12-13 18:32",
+   "last_seen": "2026-12-13 20:57",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -224,21 +224,6 @@
    "category": "Access point",
    "last_seen": "2026-11-25 17:16",
    "first_seen": "2026-11-22 16:51",
-   "notified": true,
-   "is_new": false
-  },
-  {
-   "id": "hva-7811834",
-   "source": "HardverApró",
-   "title": "UniFi Switch Pro 24 (USW-Pro-24, Gen2)",
-   "url": "https://hardverapro.hu/apro/unifi_switch_pro_24_usw-pro-24_gen2_2/friss.html",
-   "price": "99 000 Ft",
-   "on_hold": false,
-   "location": "VIII. kerület, XI. kerület",
-   "posted": "ma 13:28",
-   "category": "Switch",
-   "last_seen": "2026-11-22 20:05",
-   "first_seen": "2026-11-22 14:07",
    "notified": true,
    "is_new": false
   },
