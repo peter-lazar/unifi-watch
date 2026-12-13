@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 06:56",
+ "updated": "2026-12-13 08:35",
  "last_push_day": "2026-12-12",
  "listings": [
   {
@@ -12,7 +12,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-13 06:56",
+   "last_seen": "2026-12-13 08:35",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -27,7 +27,7 @@
    "location": "Budapest",
    "posted": "tegnap 22:59",
    "category": "Access point",
-   "last_seen": "2026-12-13 06:56",
+   "last_seen": "2026-12-13 08:35",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -117,7 +117,7 @@
    "location": "Budapest",
    "posted": "tegnap 23:25",
    "category": "Access point",
-   "last_seen": "2026-12-13 06:56",
+   "last_seen": "2026-12-13 08:35",
    "first_seen": "2026-12-04 23:28",
    "notified": true,
    "is_new": false
@@ -130,9 +130,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "tegnap 22:09",
+   "posted": "ma 07:03",
    "category": "Access point",
-   "last_seen": "2026-12-13 06:56",
+   "last_seen": "2026-12-13 08:35",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -207,7 +207,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "tegnap 19:03",
    "category": "Access point",
-   "last_seen": "2026-12-13 06:56",
+   "last_seen": "2026-12-13 08:35",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
