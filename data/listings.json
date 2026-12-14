@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-14 14:55",
+ "updated": "2026-12-14 20:04",
  "last_push_day": "2026-12-14",
  "listings": [
+  {
+   "id": "hva-7848492",
+   "source": "HardverApró",
+   "title": "Unifi Pro Max 16 Switch",
+   "url": "https://hardverapro.hu/apro/unifi_pro_max_16_switch/friss.html",
+   "price": "90 000 Ft",
+   "on_hold": false,
+   "location": "Budapest, Szigetszentmiklós",
+   "posted": "ma 16:15",
+   "category": "Switch",
+   "last_seen": "2026-12-14 20:04",
+   "first_seen": "2026-12-14 20:04",
+   "notified": true,
+   "is_new": true
+  },
   {
    "id": "hva-7847893",
    "source": "HardverApró",
@@ -12,10 +27,10 @@
    "location": "Sopron",
    "posted": "ma 11:11",
    "category": "Access point",
-   "last_seen": "2026-12-14 14:55",
+   "last_seen": "2026-12-14 20:04",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "hva-7847841",
@@ -27,10 +42,10 @@
    "location": "Sopron",
    "posted": "ma 10:44",
    "category": "Access point",
-   "last_seen": "2026-12-14 14:55",
+   "last_seen": "2026-12-14 20:04",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "hva-7847689",
@@ -42,7 +57,7 @@
    "location": "XV. kerület",
    "posted": "ma 09:13",
    "category": "Access point",
-   "last_seen": "2026-12-14 14:55",
+   "last_seen": "2026-12-14 20:04",
    "first_seen": "2026-12-14 10:31",
    "notified": true,
    "is_new": false
@@ -57,7 +72,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-14 14:55",
+   "last_seen": "2026-12-14 20:04",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -70,9 +85,9 @@
    "price": "20 000 Ft",
    "on_hold": false,
    "location": "Budapest",
-   "posted": "ma 12:25",
+   "posted": "ma 15:27",
    "category": "Access point",
-   "last_seen": "2026-12-14 14:55",
+   "last_seen": "2026-12-14 20:04",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -175,9 +190,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 10:52",
+   "posted": "ma 18:47",
    "category": "Access point",
-   "last_seen": "2026-12-14 14:55",
+   "last_seen": "2026-12-14 20:04",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -252,7 +267,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 08:29",
    "category": "Access point",
-   "last_seen": "2026-12-14 14:55",
+   "last_seen": "2026-12-14 20:04",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
