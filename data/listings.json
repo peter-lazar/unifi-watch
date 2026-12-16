@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16 16:59",
- "last_push_day": "2026-12-15",
+ "updated": "2026-12-16 20:25",
+ "last_push_day": "2026-12-16",
  "listings": [
   {
    "id": "hva-7848492",
@@ -27,7 +27,7 @@
    "location": "Sopron",
    "posted": "ma 10:20",
    "category": "Access point",
-   "last_seen": "2026-12-16 16:59",
+   "last_seen": "2026-12-16 20:25",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "Sopron",
    "posted": "ma 10:20",
    "category": "Access point",
-   "last_seen": "2026-12-16 16:59",
+   "last_seen": "2026-12-16 20:25",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-16 16:59",
+   "last_seen": "2026-12-16 20:25",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-16 16:59",
+   "last_seen": "2026-12-16 20:25",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -190,9 +190,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 11:04",
+   "posted": "ma 19:57",
    "category": "Access point",
-   "last_seen": "2026-12-16 16:59",
+   "last_seen": "2026-12-16 20:25",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -265,24 +265,9 @@
    "price": "33 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "ma 07:50",
+   "posted": "ma 17:22",
    "category": "Access point",
-   "last_seen": "2026-12-16 16:59",
-   "first_seen": "2026-11-22 16:51",
-   "notified": true,
-   "is_new": false
-  },
-  {
-   "id": "hva-7812268",
-   "source": "HardverApró",
-   "title": "Új Original dobozos Ubiquiti UniFi U7 Pro",
-   "url": "https://hardverapro.hu/apro/uj_original_dobozos_ubiquiti_unifi_u7_pro/friss.html",
-   "price": "55 000 Ft",
-   "on_hold": true,
-   "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "2026-11-22",
-   "category": "Access point",
-   "last_seen": "2026-11-25 17:16",
+   "last_seen": "2026-12-16 20:25",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
