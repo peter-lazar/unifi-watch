@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 09:37",
+ "updated": "2026-12-16 10:31",
  "last_push_day": "2026-12-15",
  "listings": [
   {
@@ -18,31 +18,31 @@
    "is_new": false
   },
   {
-   "id": "hva-7847893",
+   "id": "hva-7847841",
    "source": "HardverApró",
-   "title": "Ubiquiti UniFi U6-Extender WiFi 6 access point",
-   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_u6-extender_wifi_6_access_point/friss.html",
-   "price": "49 000 Ft",
+   "title": "Ubiquiti UniFi U6 Long-Range (U6-LR) WiFi 6 access point",
+   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_u6_long-range_u6-lr_wifi_6_access_p/friss.html",
+   "price": "46 000 Ft",
    "on_hold": false,
    "location": "Sopron",
-   "posted": "2026-12-14",
+   "posted": "ma 10:20",
    "category": "Access point",
-   "last_seen": "2026-12-16 09:37",
+   "last_seen": "2026-12-16 10:31",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
   },
   {
-   "id": "hva-7847841",
+   "id": "hva-7847893",
    "source": "HardverApró",
-   "title": "Ubiquiti UniFi U6 Long-Range (U6-LR) WiFi 6 access point",
-   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_u6_long-range_u6-lr_wifi_6_access_p/friss.html",
-   "price": "49 000 Ft",
+   "title": "Ubiquiti UniFi U6-Extender WiFi 6 access point",
+   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_u6-extender_wifi_6_access_point/friss.html",
+   "price": "46 000 Ft",
    "on_hold": false,
    "location": "Sopron",
-   "posted": "2026-12-14",
+   "posted": "ma 10:20",
    "category": "Access point",
-   "last_seen": "2026-12-16 09:37",
+   "last_seen": "2026-12-16 10:31",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-16 09:37",
+   "last_seen": "2026-12-16 10:31",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-16 09:37",
+   "last_seen": "2026-12-16 10:31",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -192,7 +192,7 @@
    "location": "Debrecen",
    "posted": "ma 07:08",
    "category": "Access point",
-   "last_seen": "2026-12-16 09:37",
+   "last_seen": "2026-12-16 10:31",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -267,7 +267,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 07:50",
    "category": "Access point",
-   "last_seen": "2026-12-16 09:37",
+   "last_seen": "2026-12-16 10:31",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false

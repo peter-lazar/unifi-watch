@@ -1,13 +1,13 @@
 # UniFi access points & switches
 
-Last update: **2026-12-16 09:37** (Budapest time) · 24 listings · 🆕 = new in the last run
+Last update: **2026-12-16 10:31** (Budapest time) · 24 listings · 🆕 = new in the last run
 
 ## Access point (17)
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
-|  | [Ubiquiti UniFi U6-Extender WiFi 6 access point](https://hardverapro.hu/apro/ubiquiti_unifi_u6-extender_wifi_6_access_point/friss.html) | 49 000 Ft | Sopron | HardverApró | 2026-12-14 |
-|  | [Ubiquiti UniFi U6 Long-Range (U6-LR) WiFi 6 access point](https://hardverapro.hu/apro/ubiquiti_unifi_u6_long-range_u6-lr_wifi_6_access_p/friss.html) | 49 000 Ft | Sopron | HardverApró | 2026-12-14 |
+|  | [Ubiquiti UniFi U6 Long-Range (U6-LR) WiFi 6 access point](https://hardverapro.hu/apro/ubiquiti_unifi_u6_long-range_u6-lr_wifi_6_access_p/friss.html) | 46 000 Ft | Sopron | HardverApró | ma 10:20 |
+|  | [Ubiquiti UniFi U6-Extender WiFi 6 access point](https://hardverapro.hu/apro/ubiquiti_unifi_u6-extender_wifi_6_access_point/friss.html) | 46 000 Ft | Sopron | HardverApró | ma 10:20 |
 |  | [Unifi AP Börze](https://hardverapro.hu/apro/unifi_ap_borze/friss.html) | 10 000 Ft (on hold) | XV. kerület | HardverApró | tegnap 09:13 |
 |  | [ÚJ, bontatlan Ubiquiti UniFi U7-Lite (WiFi 7) Access Point eladó](https://hardverapro.hu/apro/uj_bontatlan_ubiquiti_unifi_u7-lite_wifi_7_access/friss.html) | 40 000 Ft | XIV. kerület | HardverApró | 2026-12-11 |
 |  | [2 db Ubiquiti UniFi UAP-AC-LR AC Long Range Wi-Fi Access Point](https://hardverapro.hu/apro/2_db_ubiquiti_unifi_uap-ac-lr_ac_long_range_wi-fi/friss.html) | 20 000 Ft (on hold) | Budapest | HardverApró | 2026-12-14 |
