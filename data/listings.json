@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 23:58",
+ "updated": "2026-12-16 02:14",
  "last_push_day": "2026-12-15",
  "listings": [
   {
@@ -25,9 +25,9 @@
    "price": "49 000 Ft",
    "on_hold": false,
    "location": "Sopron",
-   "posted": "tegnap 11:11",
+   "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-15 23:58",
+   "last_seen": "2026-12-16 02:14",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -40,9 +40,9 @@
    "price": "49 000 Ft",
    "on_hold": false,
    "location": "Sopron",
-   "posted": "tegnap 10:44",
+   "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-15 23:58",
+   "last_seen": "2026-12-16 02:14",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-15 23:58",
+   "last_seen": "2026-12-16 02:14",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -85,9 +85,9 @@
    "price": "20 000 Ft",
    "on_hold": true,
    "location": "Budapest",
-   "posted": "tegnap 21:05",
+   "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-15 23:58",
+   "last_seen": "2026-12-16 02:14",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -190,9 +190,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 20:43",
+   "posted": "tegnap 20:43",
    "category": "Access point",
-   "last_seen": "2026-12-15 23:58",
+   "last_seen": "2026-12-16 02:14",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -265,9 +265,9 @@
    "price": "33 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "ma 19:15",
+   "posted": "tegnap 19:15",
    "category": "Access point",
-   "last_seen": "2026-12-15 23:58",
+   "last_seen": "2026-12-16 02:14",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
