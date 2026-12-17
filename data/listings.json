@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-17 18:55",
- "last_push_day": "2026-12-16",
+ "updated": "2026-12-17 20:42",
+ "last_push_day": "2026-12-17",
  "listings": [
+  {
+   "id": "hva-7854327",
+   "source": "HardverApró",
+   "title": "Unifi 24 port PoE Gen2 USW-24-POE switch eladó",
+   "url": "https://hardverapro.hu/apro/unifi_24_port_poe_gen2_usw-24-poe_switch_elado/friss.html",
+   "price": "125 000 Ft",
+   "on_hold": false,
+   "location": "Kecskemét",
+   "posted": "ma 20:37",
+   "category": "Switch",
+   "last_seen": "2026-12-17 20:42",
+   "first_seen": "2026-12-17 20:42",
+   "notified": true,
+   "is_new": true
+  },
   {
    "id": "hva-7848492",
    "source": "HardverApró",
@@ -27,7 +42,7 @@
    "location": "Sopron",
    "posted": "tegnap 10:20",
    "category": "Access point",
-   "last_seen": "2026-12-17 18:55",
+   "last_seen": "2026-12-17 20:42",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -72,7 +87,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-17 18:55",
+   "last_seen": "2026-12-17 20:42",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -87,7 +102,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-17 18:55",
+   "last_seen": "2026-12-17 20:42",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -192,7 +207,7 @@
    "location": "Debrecen",
    "posted": "ma 11:33",
    "category": "Access point",
-   "last_seen": "2026-12-17 18:55",
+   "last_seen": "2026-12-17 20:42",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -222,7 +237,7 @@
    "location": "Kecskemét, Lajosmizse, Nagykőrös",
    "posted": "ma 16:43",
    "category": "Switch",
-   "last_seen": "2026-12-17 18:55",
+   "last_seen": "2026-12-17 20:42",
    "first_seen": "2026-12-02 11:54",
    "notified": true,
    "is_new": false
@@ -252,7 +267,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 14:37",
    "category": "Access point",
-   "last_seen": "2026-12-17 18:55",
+   "last_seen": "2026-12-17 20:42",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
