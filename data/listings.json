@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 16:47",
+ "updated": "2026-12-17 18:55",
  "last_push_day": "2026-12-16",
  "listings": [
   {
@@ -27,7 +27,7 @@
    "location": "Sopron",
    "posted": "tegnap 10:20",
    "category": "Access point",
-   "last_seen": "2026-12-17 16:47",
+   "last_seen": "2026-12-17 18:55",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "Sopron",
    "posted": "tegnap 10:20",
    "category": "Access point",
-   "last_seen": "2026-12-17 16:47",
+   "last_seen": "2026-12-17 18:55",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-17 16:47",
+   "last_seen": "2026-12-17 18:55",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-17 16:47",
+   "last_seen": "2026-12-17 18:55",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -192,7 +192,7 @@
    "location": "Debrecen",
    "posted": "ma 11:33",
    "category": "Access point",
-   "last_seen": "2026-12-17 16:47",
+   "last_seen": "2026-12-17 18:55",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -222,7 +222,7 @@
    "location": "Kecskemét, Lajosmizse, Nagykőrös",
    "posted": "ma 16:43",
    "category": "Switch",
-   "last_seen": "2026-12-17 16:47",
+   "last_seen": "2026-12-17 18:55",
    "first_seen": "2026-12-02 11:54",
    "notified": true,
    "is_new": false
@@ -243,21 +243,6 @@
    "is_new": false
   },
   {
-   "id": "hva-7818489",
-   "source": "HardverApró",
-   "title": "Ubiquiti Unifi Switch Pro 24 - Gigabit PoE Switch",
-   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_switch_pro_24_gigabit_poe_switch/friss.html",
-   "price": "190 000 Ft",
-   "on_hold": false,
-   "location": "XIII. kerület",
-   "posted": "ma 11:34",
-   "category": "Switch",
-   "last_seen": "2026-11-26 17:11",
-   "first_seen": "2026-11-26 14:34",
-   "notified": true,
-   "is_new": false
-  },
-  {
    "id": "hva-7812254",
    "source": "HardverApró",
    "title": "Ubiquiti UAP-AC-PRO - bontatlan csomagolás",
@@ -267,7 +252,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 14:37",
    "category": "Access point",
-   "last_seen": "2026-12-17 16:47",
+   "last_seen": "2026-12-17 18:55",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
