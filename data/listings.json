@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 12:42",
+ "updated": "2026-12-17 16:47",
  "last_push_day": "2026-12-16",
  "listings": [
   {
@@ -27,7 +27,7 @@
    "location": "Sopron",
    "posted": "tegnap 10:20",
    "category": "Access point",
-   "last_seen": "2026-12-17 12:42",
+   "last_seen": "2026-12-17 16:47",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "Sopron",
    "posted": "tegnap 10:20",
    "category": "Access point",
-   "last_seen": "2026-12-17 12:42",
+   "last_seen": "2026-12-17 16:47",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-17 12:42",
+   "last_seen": "2026-12-17 16:47",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-17 12:42",
+   "last_seen": "2026-12-17 16:47",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -192,7 +192,7 @@
    "location": "Debrecen",
    "posted": "ma 11:33",
    "category": "Access point",
-   "last_seen": "2026-12-17 12:42",
+   "last_seen": "2026-12-17 16:47",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -220,9 +220,9 @@
    "price": "62 990 Ft",
    "on_hold": false,
    "location": "Kecskemét, Lajosmizse, Nagykőrös",
-   "posted": "ma 06:28",
+   "posted": "ma 16:43",
    "category": "Switch",
-   "last_seen": "2026-12-15 11:04",
+   "last_seen": "2026-12-17 16:47",
    "first_seen": "2026-12-02 11:54",
    "notified": true,
    "is_new": false
@@ -265,9 +265,9 @@
    "price": "33 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "ma 09:56",
+   "posted": "ma 14:37",
    "category": "Access point",
-   "last_seen": "2026-12-17 12:42",
+   "last_seen": "2026-12-17 16:47",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
@@ -299,21 +299,6 @@
    "category": "Access point",
    "last_seen": "2026-11-27 11:15",
    "first_seen": "2026-11-14 21:53",
-   "notified": true,
-   "is_new": false
-  },
-  {
-   "id": "hva-7743247",
-   "source": "HardverApró",
-   "title": "Új Original dobozos Ubiquiti UniFi UAP-AC-LR",
-   "url": "https://hardverapro.hu/apro/uj_original_dobozos_ubiquiti_unifi_uap-ac-lr/friss.html",
-   "price": "29 000 Ft",
-   "on_hold": true,
-   "location": "Nyírbátor",
-   "posted": "ma 12:00",
-   "category": "Access point",
-   "last_seen": "2026-11-26 14:34",
-   "first_seen": "2026-11-09 00:42",
    "notified": true,
    "is_new": false
   },
