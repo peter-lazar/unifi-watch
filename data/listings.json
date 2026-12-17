@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 06:42",
+ "updated": "2026-12-17 10:43",
  "last_push_day": "2026-12-16",
  "listings": [
   {
@@ -27,7 +27,7 @@
    "location": "Sopron",
    "posted": "tegnap 10:20",
    "category": "Access point",
-   "last_seen": "2026-12-17 06:42",
+   "last_seen": "2026-12-17 10:43",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "Sopron",
    "posted": "tegnap 10:20",
    "category": "Access point",
-   "last_seen": "2026-12-17 06:42",
+   "last_seen": "2026-12-17 10:43",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-17 06:42",
+   "last_seen": "2026-12-17 10:43",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-17 06:42",
+   "last_seen": "2026-12-17 10:43",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -190,9 +190,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "tegnap 19:57",
+   "posted": "ma 07:05",
    "category": "Access point",
-   "last_seen": "2026-12-17 06:42",
+   "last_seen": "2026-12-17 10:43",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -265,25 +265,10 @@
    "price": "33 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "tegnap 20:40",
+   "posted": "ma 09:56",
    "category": "Access point",
-   "last_seen": "2026-12-17 06:42",
+   "last_seen": "2026-12-17 10:43",
    "first_seen": "2026-11-22 16:51",
-   "notified": true,
-   "is_new": false
-  },
-  {
-   "id": "hva-7810550",
-   "source": "HardverApró",
-   "title": "UniFi AC Mesh (UAP-AC-M) új, bontatlan",
-   "url": "https://hardverapro.hu/apro/unifi_ac_mesh_uap-ac-m_uj_bontatlan/friss.html",
-   "price": "30 000 Ft",
-   "on_hold": true,
-   "location": "Kecskemét",
-   "posted": "2026-11-22",
-   "category": "Access point",
-   "last_seen": "2026-11-26 07:10",
-   "first_seen": "2026-11-21 20:03",
    "notified": true,
    "is_new": false
   },
