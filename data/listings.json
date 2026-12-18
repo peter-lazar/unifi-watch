@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 01:39",
+ "updated": "2026-12-18 06:09",
  "last_push_day": "2026-12-17",
  "listings": [
   {
@@ -12,7 +12,7 @@
    "location": "Kecskemét",
    "posted": "tegnap 20:37",
    "category": "Switch",
-   "last_seen": "2026-12-18 01:39",
+   "last_seen": "2026-12-18 06:09",
    "first_seen": "2026-12-17 20:42",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "Sopron",
    "posted": "2026-12-16",
    "category": "Access point",
-   "last_seen": "2026-12-18 01:39",
+   "last_seen": "2026-12-18 06:09",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-18 01:39",
+   "last_seen": "2026-12-18 06:09",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -102,7 +102,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-18 01:39",
+   "last_seen": "2026-12-18 06:09",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -207,7 +207,7 @@
    "location": "Debrecen",
    "posted": "tegnap 21:39",
    "category": "Access point",
-   "last_seen": "2026-12-18 01:39",
+   "last_seen": "2026-12-18 06:09",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -237,7 +237,7 @@
    "location": "Kecskemét, Lajosmizse, Nagykőrös",
    "posted": "tegnap 16:43",
    "category": "Switch",
-   "last_seen": "2026-12-18 01:39",
+   "last_seen": "2026-12-18 06:09",
    "first_seen": "2026-12-02 11:54",
    "notified": true,
    "is_new": false
@@ -267,7 +267,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "tegnap 20:51",
    "category": "Access point",
-   "last_seen": "2026-12-18 01:39",
+   "last_seen": "2026-12-18 06:09",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
