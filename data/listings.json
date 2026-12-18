@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-18 20:43",
+ "updated": "2026-12-18 23:03",
  "last_push_day": "2026-12-18",
  "listings": [
+  {
+   "id": "hva-7855918",
+   "source": "HardverApró",
+   "title": "2 db Ubiquiti UniFi AP AC PRO (UAP-AC-PRO) + PoE adapter",
+   "url": "https://hardverapro.hu/apro/2_db_ubiquiti_unifi_ap_ac_pro_uap-ac-pro_poe_adapt/friss.html",
+   "price": "44 990 Ft",
+   "on_hold": false,
+   "location": "Szombathely",
+   "posted": "ma 20:50",
+   "category": "Access point",
+   "last_seen": "2026-12-18 23:03",
+   "first_seen": "2026-12-18 23:03",
+   "notified": false,
+   "is_new": true
+  },
   {
    "id": "hva-7855131",
    "source": "HardverApró",
@@ -12,7 +27,7 @@
    "location": "VIII. kerület",
    "posted": "ma 12:40",
    "category": "Switch",
-   "last_seen": "2026-12-18 20:43",
+   "last_seen": "2026-12-18 23:03",
    "first_seen": "2026-12-18 16:44",
    "notified": true,
    "is_new": false
@@ -57,7 +72,7 @@
    "location": "Sopron",
    "posted": "2026-12-16",
    "category": "Access point",
-   "last_seen": "2026-12-18 20:43",
+   "last_seen": "2026-12-18 23:03",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -102,7 +117,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-18 20:43",
+   "last_seen": "2026-12-18 23:03",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -117,7 +132,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-18 20:43",
+   "last_seen": "2026-12-18 23:03",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -222,7 +237,7 @@
    "location": "Debrecen",
    "posted": "ma 13:29",
    "category": "Access point",
-   "last_seen": "2026-12-18 20:43",
+   "last_seen": "2026-12-18 23:03",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -282,7 +297,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 20:10",
    "category": "Access point",
-   "last_seen": "2026-12-18 20:43",
+   "last_seen": "2026-12-18 23:03",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
