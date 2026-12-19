@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 23:03",
+ "updated": "2026-12-19 01:33",
  "last_push_day": "2026-12-18",
  "listings": [
   {
@@ -10,9 +10,9 @@
    "price": "44 990 Ft",
    "on_hold": false,
    "location": "Szombathely",
-   "posted": "ma 20:50",
+   "posted": "tegnap 20:50",
    "category": "Access point",
-   "last_seen": "2026-12-18 23:03",
+   "last_seen": "2026-12-19 01:33",
    "first_seen": "2026-12-18 23:03",
    "notified": false,
    "is_new": true
@@ -25,9 +25,9 @@
    "price": "101 600 Ft",
    "on_hold": false,
    "location": "VIII. kerület",
-   "posted": "ma 12:40",
+   "posted": "tegnap 12:40",
    "category": "Switch",
-   "last_seen": "2026-12-18 23:03",
+   "last_seen": "2026-12-19 01:33",
    "first_seen": "2026-12-18 16:44",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "Sopron",
    "posted": "2026-12-16",
    "category": "Access point",
-   "last_seen": "2026-12-18 23:03",
+   "last_seen": "2026-12-19 01:33",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -117,7 +117,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-18 23:03",
+   "last_seen": "2026-12-19 01:33",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -132,7 +132,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-18 23:03",
+   "last_seen": "2026-12-19 01:33",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -235,9 +235,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 13:29",
+   "posted": "tegnap 13:29",
    "category": "Access point",
-   "last_seen": "2026-12-18 23:03",
+   "last_seen": "2026-12-19 01:33",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -295,9 +295,9 @@
    "price": "33 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "ma 20:10",
+   "posted": "tegnap 23:18",
    "category": "Access point",
-   "last_seen": "2026-12-18 23:03",
+   "last_seen": "2026-12-19 01:33",
    "first_seen": "2026-11-22 16:51",
    "notified": true,
    "is_new": false
