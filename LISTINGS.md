@@ -1,6 +1,6 @@
 # UniFi access points & switches
 
-Last update: **2026-12-22 11:06** (Budapest time) · 24 listings · 🆕 = new in the last run
+Last update: **2026-12-22 13:43** (Budapest time) · 24 listings · 🆕 = new in the last run
 
 ## Access point (15)
 
@@ -26,7 +26,7 @@ Last update: **2026-12-22 11:06** (Budapest time) · 24 listings · 🆕 = new i
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
-|  | [Ubiquiti UniFi Switch 24 PoE (US-24-500W)](https://hardverapro.hu/apro/ubiquiti_unifi_switch_24_poe_us-24-500w/friss.html) | 800 000 Ft | Kecskemét | HardverApró | ma 12:00 |
+|  | [Ubiquiti UniFi Switch 24 PoE (US-24-500W)](https://hardverapro.hu/apro/ubiquiti_unifi_switch_24_poe_us-24-500w/friss.html) | 80 000 Ft | Kecskemét | HardverApró | ma 12:00 |
 |  | [Ubiquiti UniFi csomag - US-48, Cloud Key Gen2 Plus 2TB + rack - egyben, 80000Ft+ÁFA](https://hardverapro.hu/apro/ubiquiti_unifi_csomag_us-48_cloud_key_gen2_plus_2t/friss.html) | 101 600 Ft | VIII. kerület | HardverApró | 2026-12-18 |
 |  | [Unifi 24 port PoE Gen2 USW-24-POE switch eladó](https://hardverapro.hu/apro/unifi_24_port_poe_gen2_usw-24-poe_switch_elado/friss.html) | 125 000 Ft | Kecskemét | HardverApró | tegnap 20:37 |
 |  | [Unifi Pro Max 16 Switch](https://hardverapro.hu/apro/unifi_pro_max_16_switch/friss.html) | 90 000 Ft | Budapest, Szigetszentmiklós | HardverApró | tegnap 16:15 |
