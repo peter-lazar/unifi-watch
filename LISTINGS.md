@@ -1,12 +1,12 @@
 # UniFi access points & switches
 
-Last update: **2026-12-22 07:37** (Budapest time) · 24 listings · 🆕 = new in the last run
+Last update: **2026-12-22 11:06** (Budapest time) · 24 listings · 🆕 = new in the last run
 
 ## Access point (15)
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
-| 🆕 | [Ubiquiti UNIFI U6+ eladó](https://hardverapro.hu/apro/ubiquiti_unifi_u6_elado/friss.html) | 30 000 Ft | XIX. kerület | HardverApró | tegnap 22:37 |
+|  | [Ubiquiti UNIFI U6+ eladó](https://hardverapro.hu/apro/ubiquiti_unifi_u6_elado/friss.html) | 30 000 Ft | XIX. kerület | HardverApró | tegnap 22:37 |
 |  | [2 db Ubiquiti UniFi AP AC PRO (UAP-AC-PRO) + PoE adapter](https://hardverapro.hu/apro/2_db_ubiquiti_unifi_ap_ac_pro_uap-ac-pro_poe_adapt/friss.html) | 44 990 Ft | Szombathely | HardverApró | 2026-12-18 |
 |  | [Ubiquiti UniFi U6 Long-Range (U6-LR) WiFi 6 access point](https://hardverapro.hu/apro/ubiquiti_unifi_u6_long-range_u6-lr_wifi_6_access_p/friss.html) | 46 000 Ft | Sopron | HardverApró | 2026-12-16 |
 |  | [Ubiquiti UniFi U6-Extender WiFi 6 access point](https://hardverapro.hu/apro/ubiquiti_unifi_u6-extender_wifi_6_access_point/friss.html) | 46 000 Ft | Sopron | HardverApró | tegnap 10:20 |
