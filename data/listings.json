@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 06:51",
+ "updated": "2026-12-23 10:54",
  "last_push_day": "2026-12-22",
  "listings": [
   {
@@ -10,9 +10,9 @@
    "price": "33 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "tegnap 23:24",
+   "posted": "ma 09:37",
    "category": "Access point",
-   "last_seen": "2026-12-23 06:51",
+   "last_seen": "2026-12-23 10:54",
    "first_seen": "2026-12-22 21:49",
    "notified": true,
    "is_new": false
@@ -25,9 +25,9 @@
    "price": "30 000 Ft",
    "on_hold": false,
    "location": "XIX. kerület",
-   "posted": "tegnap 21:08",
+   "posted": "ma 07:43",
    "category": "Access point",
-   "last_seen": "2026-12-23 06:51",
+   "last_seen": "2026-12-23 10:54",
    "first_seen": "2026-12-21 23:34",
    "notified": true,
    "is_new": false
@@ -57,7 +57,7 @@
    "location": "Szombathely",
    "posted": "2026-12-18",
    "category": "Access point",
-   "last_seen": "2026-12-23 06:51",
+   "last_seen": "2026-12-23 10:54",
    "first_seen": "2026-12-18 23:03",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "VIII. kerület",
    "posted": "2026-12-18",
    "category": "Switch",
-   "last_seen": "2026-12-23 06:51",
+   "last_seen": "2026-12-23 10:54",
    "first_seen": "2026-12-18 16:44",
    "notified": true,
    "is_new": false
@@ -117,7 +117,7 @@
    "location": "Sopron",
    "posted": "2026-12-16",
    "category": "Access point",
-   "last_seen": "2026-12-23 06:51",
+   "last_seen": "2026-12-23 10:54",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -162,7 +162,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-23 06:51",
+   "last_seen": "2026-12-23 10:54",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -177,7 +177,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-23 06:51",
+   "last_seen": "2026-12-23 10:54",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -280,9 +280,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "tegnap 14:15",
+   "posted": "ma 07:04",
    "category": "Access point",
-   "last_seen": "2026-12-23 06:51",
+   "last_seen": "2026-12-23 10:54",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -312,7 +312,7 @@
    "location": "Kecskemét, Lajosmizse, Nagykőrös",
    "posted": "tegnap 20:38",
    "category": "Switch",
-   "last_seen": "2026-12-23 06:51",
+   "last_seen": "2026-12-23 10:54",
    "first_seen": "2026-12-02 11:54",
    "notified": true,
    "is_new": false
