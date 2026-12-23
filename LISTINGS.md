@@ -1,14 +1,14 @@
 # UniFi access points & switches
 
-Last update: **2026-12-23 21:38** (Budapest time) · 26 listings · 🆕 = new in the last run
+Last update: **2026-12-24 00:01** (Budapest time) · 26 listings · 🆕 = new in the last run
 
 ## Access point (17)
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
-|  | [Eladó UniFi AP AC Pro, Lite, Long Range, 1. gen](https://hardverapro.hu/apro/elado_unifi_ap_ac_pro_lite_long_range_1_gen/friss.html) | 15 000 Ft | XXI. kerület | HardverApró | ma 11:50 |
-|  | [Ubiquiti UAP-AC-PRO - bontatlan csomagolás](https://hardverapro.hu/apro/ubiquiti_uap-ac-pro_bontatlan_csomagolas_2/friss.html) | 33 000 Ft | I. kerület, XVI. kerület, Pécel | HardverApró | ma 19:58 |
-|  | [Ubiquiti UNIFI U6+ eladó](https://hardverapro.hu/apro/ubiquiti_unifi_u6_elado/friss.html) | 30 000 Ft | XIX. kerület | HardverApró | ma 07:43 |
+|  | [Eladó UniFi AP AC Pro, Lite, Long Range, 1. gen](https://hardverapro.hu/apro/elado_unifi_ap_ac_pro_lite_long_range_1_gen/friss.html) | 15 000 Ft | XXI. kerület | HardverApró | tegnap 11:50 |
+|  | [Ubiquiti UAP-AC-PRO - bontatlan csomagolás](https://hardverapro.hu/apro/ubiquiti_uap-ac-pro_bontatlan_csomagolas_2/friss.html) | 33 000 Ft | I. kerület, XVI. kerület, Pécel | HardverApró | tegnap 19:58 |
+|  | [Ubiquiti UNIFI U6+ eladó](https://hardverapro.hu/apro/ubiquiti_unifi_u6_elado/friss.html) | 30 000 Ft | XIX. kerület | HardverApró | tegnap 07:43 |
 |  | [2 db Ubiquiti UniFi AP AC PRO (UAP-AC-PRO) + PoE adapter](https://hardverapro.hu/apro/2_db_ubiquiti_unifi_ap_ac_pro_uap-ac-pro_poe_adapt/friss.html) | 44 990 Ft | Szombathely | HardverApró | 2026-12-18 |
 |  | [Ubiquiti UniFi U6 Long-Range (U6-LR) WiFi 6 access point](https://hardverapro.hu/apro/ubiquiti_unifi_u6_long-range_u6-lr_wifi_6_access_p/friss.html) | 46 000 Ft | Sopron | HardverApró | 2026-12-16 |
 |  | [Ubiquiti UniFi U6-Extender WiFi 6 access point](https://hardverapro.hu/apro/ubiquiti_unifi_u6-extender_wifi_6_access_point/friss.html) | 46 000 Ft | Sopron | HardverApró | tegnap 10:20 |
@@ -19,7 +19,7 @@ Last update: **2026-12-23 21:38** (Budapest time) · 26 listings · 🆕 = new i
 |  | [Unifi U6-Lite](https://hardverapro.hu/apro/unifi_u6-lite_3/friss.html) | 20 000 Ft | Veszprém | HardverApró | tegnap 09:54 |
 |  | [UniFi 48V/0.32A PoE Injektor U5, U6, U6+ Access Pointokhoz](https://hardverapro.hu/apro/unifi_48v_0_32a_poe_injektor_u5_u6_u6_access_point/friss.html) | 3 000 Ft | IV. kerület, XIV. kerület, XV. kerület | HardverApró | tegnap 18:50 |
 |  | [Ubiquiti AC LR AP + Poe adapter](https://hardverapro.hu/apro/ubiquiti_ac_lr_ap_poe_adapter/friss.html) | 24 990 Ft | Budapest | HardverApró | tegnap 23:25 |
-|  | [Ubiquiti UniFi nanoHD access point (WiFi 5, 4x4 MU-MIMO, PoE injektorral)](https://hardverapro.hu/apro/ubiquiti_unifi_nanohd_access_point_wifi_5_4x4_mu-m/friss.html) | 25 900 Ft | Debrecen | HardverApró | ma 14:57 |
+|  | [Ubiquiti UniFi nanoHD access point (WiFi 5, 4x4 MU-MIMO, PoE injektorral)](https://hardverapro.hu/apro/ubiquiti_unifi_nanohd_access_point_wifi_5_4x4_mu-m/friss.html) | 25 900 Ft | Debrecen | HardverApró | tegnap 14:57 |
 |  | [Ubiquiti unifi UK Ultra kültéri Access Point](https://hardverapro.hu/apro/ubiquiti_unifi_uk_ultra_kulteri_access_point_uj/friss.html) | 26 000 Ft (on hold) | Budapest, Győr, Pusztaszabolcs | HardverApró | tegnap 07:42 |
 |  | [Ubiquiti UAP-AC-PRO - bontatlan csomagolás](https://hardverapro.hu/apro/ubiquiti_uap-ac-pro_bontatlan_csomagolas/friss.html) | 33 000 Ft | I. kerület, XVI. kerület, Pécel | HardverApró | ma 07:10 |
 |  | [Ubiquiti UniFi U6 Mesh Wi-Fi 6 Access Point + PoE injektor](https://hardverapro.hu/apro/ubiquiti_unifi_u6_mesh_wi-fi_6_access_point_poe_in/friss.html) | 30 000 Ft (on hold) | XXI. kerület | HardverApró | 2026-12-01 |
