@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 12:49",
+ "updated": "2026-12-27 17:06",
  "last_push_day": "2026-12-26",
  "listings": [
   {
@@ -10,9 +10,9 @@
    "price": "15 000 Ft",
    "on_hold": false,
    "location": "XXI. kerület",
-   "posted": "2026-12-25",
+   "posted": "ma 16:58",
    "category": "Access point",
-   "last_seen": "2026-12-27 12:49",
+   "last_seen": "2026-12-27 17:06",
    "first_seen": "2026-12-23 13:21",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "XIX. kerület",
    "posted": "2026-12-23",
    "category": "Access point",
-   "last_seen": "2026-12-27 12:49",
+   "last_seen": "2026-12-27 17:06",
    "first_seen": "2026-12-21 23:34",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "Szombathely",
    "posted": "2026-12-18",
    "category": "Access point",
-   "last_seen": "2026-12-27 12:49",
+   "last_seen": "2026-12-27 17:06",
    "first_seen": "2026-12-18 23:03",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "VIII. kerület",
    "posted": "2026-12-18",
    "category": "Switch",
-   "last_seen": "2026-12-27 12:49",
+   "last_seen": "2026-12-27 17:06",
    "first_seen": "2026-12-18 16:44",
    "notified": true,
    "is_new": false
@@ -132,7 +132,7 @@
    "location": "Sopron",
    "posted": "2026-12-16",
    "category": "Access point",
-   "last_seen": "2026-12-27 12:49",
+   "last_seen": "2026-12-27 17:06",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -177,7 +177,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-27 12:49",
+   "last_seen": "2026-12-27 17:06",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -192,7 +192,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-27 12:49",
+   "last_seen": "2026-12-27 17:06",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -280,9 +280,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 07:03",
+   "posted": "ma 15:04",
    "category": "Access point",
-   "last_seen": "2026-12-27 12:49",
+   "last_seen": "2026-12-27 17:06",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -344,21 +344,6 @@
    "category": "Access point",
    "last_seen": "2026-12-11 15:56",
    "first_seen": "2026-11-16 07:37",
-   "notified": true,
-   "is_new": false
-  },
-  {
-   "id": "hva-7785819",
-   "source": "HardverApró",
-   "title": "Ubiquiti UniFi csomag - US-48, Cloud Key Gen2 Plus 2TB + rack - egyben, 100000Ft+ÁFA",
-   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_csomag_us-16-150w_us-48_cloud_key_g/friss.html",
-   "price": "127 000 Ft",
-   "on_hold": false,
-   "location": "VIII. kerület",
-   "posted": "2026-11-30",
-   "category": "Switch",
-   "last_seen": "2026-12-06 15:27",
-   "first_seen": "2026-11-06 22:37",
    "notified": true,
    "is_new": false
   }
