@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 01:52",
+ "updated": "2026-12-27 06:34",
  "last_push_day": "2026-12-26",
  "listings": [
   {
@@ -12,7 +12,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-25",
    "category": "Access point",
-   "last_seen": "2026-12-27 01:52",
+   "last_seen": "2026-12-27 06:34",
    "first_seen": "2026-12-23 13:21",
    "notified": true,
    "is_new": false
@@ -27,7 +27,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "tegnap 19:59",
    "category": "Access point",
-   "last_seen": "2026-12-27 01:52",
+   "last_seen": "2026-12-27 06:34",
    "first_seen": "2026-12-22 21:49",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "XIX. kerület",
    "posted": "2026-12-23",
    "category": "Access point",
-   "last_seen": "2026-12-27 01:52",
+   "last_seen": "2026-12-27 06:34",
    "first_seen": "2026-12-21 23:34",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "Szombathely",
    "posted": "2026-12-18",
    "category": "Access point",
-   "last_seen": "2026-12-27 01:52",
+   "last_seen": "2026-12-27 06:34",
    "first_seen": "2026-12-18 23:03",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "VIII. kerület",
    "posted": "2026-12-18",
    "category": "Switch",
-   "last_seen": "2026-12-27 01:52",
+   "last_seen": "2026-12-27 06:34",
    "first_seen": "2026-12-18 16:44",
    "notified": true,
    "is_new": false
@@ -132,7 +132,7 @@
    "location": "Sopron",
    "posted": "2026-12-16",
    "category": "Access point",
-   "last_seen": "2026-12-27 01:52",
+   "last_seen": "2026-12-27 06:34",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -177,7 +177,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-27 01:52",
+   "last_seen": "2026-12-27 06:34",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -192,7 +192,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-27 01:52",
+   "last_seen": "2026-12-27 06:34",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -243,21 +243,6 @@
    "is_new": false
   },
   {
-   "id": "hva-7833424",
-   "source": "HardverApró",
-   "title": "UniFi 48V/0.32A PoE Injektor U5, U6, U6+ Access Pointokhoz",
-   "url": "https://hardverapro.hu/apro/unifi_48v_0_32a_poe_injektor_u5_u6_u6_access_point/friss.html",
-   "price": "3 000 Ft",
-   "on_hold": false,
-   "location": "IV. kerület, XIV. kerület, XV. kerület",
-   "posted": "tegnap 18:50",
-   "category": "Access point",
-   "last_seen": "2026-12-06 03:22",
-   "first_seen": "2026-12-05 18:56",
-   "notified": true,
-   "is_new": false
-  },
-  {
    "id": "hva-7832763",
    "source": "HardverApró",
    "title": "Ubiquiti Unifi USW Flex mini Switch",
@@ -297,7 +282,7 @@
    "location": "Debrecen",
    "posted": "tegnap 15:27",
    "category": "Access point",
-   "last_seen": "2026-12-27 01:52",
+   "last_seen": "2026-12-27 06:34",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
