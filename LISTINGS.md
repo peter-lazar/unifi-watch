@@ -1,13 +1,13 @@
 # UniFi access points & switches
 
-Last update: **2026-12-28 20:58** (Budapest time) · 23 listings · 🆕 = new in the last run
+Last update: **2026-12-28 23:28** (Budapest time) · 23 listings · 🆕 = new in the last run
 
 ## Access point (16)
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
 |  | [Eladó UniFi AP AC Pro, Lite, Long Range, 1. gen](https://hardverapro.hu/apro/elado_unifi_ap_ac_pro_lite_long_range_1_gen/friss.html) | 15 000 Ft | XXI. kerület | HardverApró | ma 08:10 |
-|  | [Ubiquiti UAP-AC-PRO - bontatlan csomagolás](https://hardverapro.hu/apro/ubiquiti_uap-ac-pro_bontatlan_csomagolas_2/friss.html) | 33 000 Ft | I. kerület, XVI. kerület, Pécel | HardverApró | ma 19:52 |
+|  | [Ubiquiti UAP-AC-PRO - bontatlan csomagolás](https://hardverapro.hu/apro/ubiquiti_uap-ac-pro_bontatlan_csomagolas_2/friss.html) | 33 000 Ft | I. kerület, XVI. kerület, Pécel | HardverApró | ma 23:06 |
 |  | [Ubiquiti UNIFI U6+ eladó](https://hardverapro.hu/apro/ubiquiti_unifi_u6_elado/friss.html) | 30 000 Ft (on hold) | XIX. kerület | HardverApró | 2026-12-23 |
 |  | [2 db Ubiquiti UniFi AP AC PRO (UAP-AC-PRO) + PoE adapter](https://hardverapro.hu/apro/2_db_ubiquiti_unifi_ap_ac_pro_uap-ac-pro_poe_adapt/friss.html) | 44 990 Ft | Szombathely | HardverApró | 2026-12-18 |
 |  | [Ubiquiti UniFi U6 Long-Range (U6-LR) WiFi 6 access point](https://hardverapro.hu/apro/ubiquiti_unifi_u6_long-range_u6-lr_wifi_6_access_p/friss.html) | 46 000 Ft | Sopron | HardverApró | 2026-12-16 |
@@ -33,4 +33,4 @@ Last update: **2026-12-28 20:58** (Budapest time) · 23 listings · 🆕 = new i
 |  | [Unifi Pro Max 16 Switch](https://hardverapro.hu/apro/unifi_pro_max_16_switch/friss.html) | 90 000 Ft | Budapest, Szigetszentmiklós | HardverApró | tegnap 16:15 |
 |  | [Ubiquiti UniFi Switch 48 PoE 500W (US-48-500W)](https://hardverapro.hu/apro/ubiquiti_unifi_switch_48_poe/friss.html) | 84 990 Ft | Hévíz | HardverApró | tegnap 18:28 |
 |  | [Ubiquiti Unifi USW Flex mini Switch](https://hardverapro.hu/apro/ubiquiti_unifi_usw_flex_mini_switch/friss.html) | 7 500 Ft | Sopron | HardverApró | ma 14:02 |
-|  | [Unifi US-48 switch](https://hardverapro.hu/apro/unifi_us-48_switch_4/friss.html) | 62 990 Ft | Kecskemét, Lajosmizse, Nagykőrös | HardverApró | ma 10:37 |
+|  | [Unifi US-48 switch](https://hardverapro.hu/apro/unifi_us-48_switch_4/friss.html) | 62 990 Ft | Kecskemét, Lajosmizse, Nagykőrös | HardverApró | ma 22:55 |
