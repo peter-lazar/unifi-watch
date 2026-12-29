@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-29 07:58",
- "last_push_day": "2026-12-28",
+ "updated": "2026-12-29 11:53",
+ "last_push_day": "2026-12-29",
  "listings": [
+  {
+   "id": "hva-7869535",
+   "source": "HardverApró",
+   "title": "Ubiquiti UniFi AC Mesh 5-Pack UAP-AC-M-5 új, bontatlan",
+   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_ac_mesh_5-pack_uap-ac-m-5_uj_bontat/friss.html",
+   "price": "170 000 Ft",
+   "on_hold": false,
+   "location": "Nagykáta",
+   "posted": "ma 10:56",
+   "category": "Access point",
+   "last_seen": "2026-12-29 11:53",
+   "first_seen": "2026-12-29 11:53",
+   "notified": true,
+   "is_new": true
+  },
   {
    "id": "hva-7862982",
    "source": "HardverApró",
@@ -12,7 +27,7 @@
    "location": "XXI. kerület",
    "posted": "ma 07:55",
    "category": "Access point",
-   "last_seen": "2026-12-29 07:58",
+   "last_seen": "2026-12-29 11:53",
    "first_seen": "2026-12-23 13:21",
    "notified": true,
    "is_new": false
@@ -25,9 +40,9 @@
    "price": "33 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "tegnap 23:06",
+   "posted": "ma 09:41",
    "category": "Access point",
-   "last_seen": "2026-12-29 07:58",
+   "last_seen": "2026-12-29 11:53",
    "first_seen": "2026-12-22 21:49",
    "notified": true,
    "is_new": false
@@ -42,7 +57,7 @@
    "location": "XIX. kerület",
    "posted": "2026-12-23",
    "category": "Access point",
-   "last_seen": "2026-12-29 07:58",
+   "last_seen": "2026-12-29 11:53",
    "first_seen": "2026-12-21 23:34",
    "notified": true,
    "is_new": false
@@ -87,7 +102,7 @@
    "location": "VIII. kerület",
    "posted": "2026-12-18",
    "category": "Switch",
-   "last_seen": "2026-12-29 07:58",
+   "last_seen": "2026-12-29 11:53",
    "first_seen": "2026-12-18 16:44",
    "notified": true,
    "is_new": false
@@ -132,7 +147,7 @@
    "location": "Sopron",
    "posted": "2026-12-16",
    "category": "Access point",
-   "last_seen": "2026-12-29 07:58",
+   "last_seen": "2026-12-29 11:53",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -177,7 +192,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-29 07:58",
+   "last_seen": "2026-12-29 11:53",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -192,7 +207,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-29 07:58",
+   "last_seen": "2026-12-29 11:53",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -282,7 +297,7 @@
    "location": "Debrecen",
    "posted": "tegnap 11:30",
    "category": "Access point",
-   "last_seen": "2026-12-29 07:58",
+   "last_seen": "2026-12-29 11:53",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
