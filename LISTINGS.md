@@ -1,6 +1,6 @@
 # UniFi access points & switches
 
-Last update: **2026-12-30 20:49** (Budapest time) · 24 listings · 🆕 = new in the last run
+Last update: **2026-12-30 22:17** (Budapest time) · 25 listings · 🆕 = new in the last run
 
 ## Access point (17)
 
@@ -35,3 +35,9 @@ Last update: **2026-12-30 20:49** (Budapest time) · 24 listings · 🆕 = new i
 |  | [Ubiquiti UniFi Switch 48 PoE 500W (US-48-500W)](https://hardverapro.hu/apro/ubiquiti_unifi_switch_48_poe/friss.html) | 84 990 Ft | Hévíz | HardverApró | tegnap 18:28 |
 |  | [Ubiquiti Unifi USW Flex mini Switch](https://hardverapro.hu/apro/ubiquiti_unifi_usw_flex_mini_switch/friss.html) | 7 500 Ft | Sopron | HardverApró | ma 14:02 |
 |  | [Unifi US-48 switch](https://hardverapro.hu/apro/unifi_us-48_switch_4/friss.html) | 62 990 Ft | Kecskemét, Lajosmizse, Nagykőrös | HardverApró | ma 09:04 |
+
+## Access point + Switch (1)
+
+| | Item | Price | Location | Site | Posted |
+|---|---|---|---|---|---|
+| 🆕 | [Unifi EFG, Switch, AP, Viewport eladó!](https://hardverapro.hu/apro/unifi_switch_kamera_ap_udm-se_eladok/friss.html) | 100 000 Ft | Szolnok | HardverApró | Előresorolva |
