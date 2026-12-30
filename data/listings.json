@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 13:52",
+ "updated": "2026-12-30 20:49",
  "last_push_day": "2026-12-30",
  "listings": [
   {
@@ -15,7 +15,7 @@
    "last_seen": "2026-12-30 13:52",
    "first_seen": "2026-12-30 13:52",
    "notified": true,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "hva-7869535",
@@ -27,7 +27,7 @@
    "location": "Nagykáta",
    "posted": "tegnap 10:56",
    "category": "Access point",
-   "last_seen": "2026-12-30 13:52",
+   "last_seen": "2026-12-30 20:49",
    "first_seen": "2026-12-29 11:53",
    "notified": true,
    "is_new": false
@@ -42,7 +42,7 @@
    "location": "XXI. kerület",
    "posted": "tegnap 07:55",
    "category": "Access point",
-   "last_seen": "2026-12-30 13:52",
+   "last_seen": "2026-12-30 20:49",
    "first_seen": "2026-12-23 13:21",
    "notified": true,
    "is_new": false
@@ -55,9 +55,9 @@
    "price": "33 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "ma 13:21",
+   "posted": "ma 20:34",
    "category": "Access point",
-   "last_seen": "2026-12-30 13:52",
+   "last_seen": "2026-12-30 20:49",
    "first_seen": "2026-12-22 21:49",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "XIX. kerület",
    "posted": "2026-12-23",
    "category": "Access point",
-   "last_seen": "2026-12-30 13:52",
+   "last_seen": "2026-12-30 20:49",
    "first_seen": "2026-12-21 23:34",
    "notified": true,
    "is_new": false
@@ -117,7 +117,7 @@
    "location": "VIII. kerület",
    "posted": "2026-12-18",
    "category": "Switch",
-   "last_seen": "2026-12-30 13:52",
+   "last_seen": "2026-12-30 20:49",
    "first_seen": "2026-12-18 16:44",
    "notified": true,
    "is_new": false
@@ -162,7 +162,7 @@
    "location": "Sopron",
    "posted": "2026-12-16",
    "category": "Access point",
-   "last_seen": "2026-12-30 13:52",
+   "last_seen": "2026-12-30 20:49",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -207,7 +207,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2026-12-30 13:52",
+   "last_seen": "2026-12-30 20:49",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -222,7 +222,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2026-12-30 13:52",
+   "last_seen": "2026-12-30 20:49",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -254,21 +254,6 @@
    "category": "Switch",
    "last_seen": "2026-12-13 06:56",
    "first_seen": "2026-12-05 21:29",
-   "notified": true,
-   "is_new": false
-  },
-  {
-   "id": "hva-7833294",
-   "source": "HardverApró",
-   "title": "Unifi U6-Lite",
-   "url": "https://hardverapro.hu/apro/unifi_u6-lite_3/friss.html",
-   "price": "20 000 Ft",
-   "on_hold": false,
-   "location": "Veszprém",
-   "posted": "tegnap 09:54",
-   "category": "Access point",
-   "last_seen": "2026-12-09 19:59",
-   "first_seen": "2026-12-05 18:56",
    "notified": true,
    "is_new": false
   },
@@ -312,7 +297,7 @@
    "location": "Debrecen",
    "posted": "2026-12-28",
    "category": "Access point",
-   "last_seen": "2026-12-30 13:52",
+   "last_seen": "2026-12-30 20:49",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
