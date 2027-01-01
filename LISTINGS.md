@@ -1,6 +1,6 @@
 # UniFi access points & switches
 
-Last update: **2027-01-01 02:55** (Budapest time) · 25 listings · 🆕 = new in the last run
+Last update: **2027-01-01 07:41** (Budapest time) · 25 listings · 🆕 = new in the last run
 
 ## Access point (17)
 
@@ -40,4 +40,4 @@ Last update: **2027-01-01 02:55** (Budapest time) · 25 listings · 🆕 = new i
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
-|  | [Unifi EFG, Switch, AP, Viewport eladó!](https://hardverapro.hu/apro/unifi_switch_kamera_ap_udm-se_eladok/friss.html) | 100 000 Ft | Szolnok | HardverApró | tegnap 18:00 |
+|  | [Unifi EFG, Switch, AP, Viewport eladó!](https://hardverapro.hu/apro/unifi_switch_kamera_ap_udm-se_eladok/friss.html) | 100 000 Ft | Szolnok | HardverApró | ma 06:00 |
