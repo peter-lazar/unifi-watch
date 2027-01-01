@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 14:41",
+ "updated": "2027-01-01 18:20",
  "last_push_day": "2027-01-01",
  "listings": [
   {
@@ -12,10 +12,10 @@
    "location": "Kunfehértó",
    "posted": "ma 12:20",
    "category": "Switch",
-   "last_seen": "2027-01-01 14:41",
+   "last_seen": "2027-01-01 18:20",
    "first_seen": "2027-01-01 14:41",
    "notified": true,
-   "is_new": true
+   "is_new": false
   },
   {
    "id": "hva-6850383",
@@ -25,9 +25,9 @@
    "price": "100 000 Ft",
    "on_hold": false,
    "location": "Szolnok",
-   "posted": "ma 12:00",
+   "posted": "ma 18:00",
    "category": "Access point + Switch",
-   "last_seen": "2027-01-01 14:41",
+   "last_seen": "2027-01-01 18:20",
    "first_seen": "2026-12-30 22:17",
    "notified": true,
    "is_new": false
@@ -57,7 +57,7 @@
    "location": "Nagykáta",
    "posted": "2026-12-29",
    "category": "Access point",
-   "last_seen": "2027-01-01 14:41",
+   "last_seen": "2027-01-01 18:20",
    "first_seen": "2026-12-29 11:53",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "XXI. kerület",
    "posted": "2026-12-29",
    "category": "Access point",
-   "last_seen": "2027-01-01 14:41",
+   "last_seen": "2027-01-01 18:20",
    "first_seen": "2026-12-23 13:21",
    "notified": true,
    "is_new": false
@@ -102,7 +102,7 @@
    "location": "XIX. kerület",
    "posted": "2026-12-23",
    "category": "Access point",
-   "last_seen": "2027-01-01 14:41",
+   "last_seen": "2027-01-01 18:20",
    "first_seen": "2026-12-21 23:34",
    "notified": true,
    "is_new": false
@@ -117,7 +117,7 @@
    "location": "Kecskemét",
    "posted": "ma 12:00",
    "category": "Switch",
-   "last_seen": "2027-01-01 14:41",
+   "last_seen": "2027-01-01 18:20",
    "first_seen": "2026-12-21 01:24",
    "notified": true,
    "is_new": false
@@ -147,7 +147,7 @@
    "location": "VIII. kerület",
    "posted": "2026-12-18",
    "category": "Switch",
-   "last_seen": "2027-01-01 14:41",
+   "last_seen": "2027-01-01 18:20",
    "first_seen": "2026-12-18 16:44",
    "notified": true,
    "is_new": false
@@ -192,7 +192,7 @@
    "location": "Sopron",
    "posted": "2026-12-16",
    "category": "Access point",
-   "last_seen": "2027-01-01 14:41",
+   "last_seen": "2027-01-01 18:20",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -237,7 +237,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2027-01-01 14:41",
+   "last_seen": "2027-01-01 18:20",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -252,7 +252,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2027-01-01 14:41",
+   "last_seen": "2027-01-01 18:20",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -288,21 +288,6 @@
    "is_new": false
   },
   {
-   "id": "hva-7832763",
-   "source": "HardverApró",
-   "title": "Ubiquiti Unifi USW Flex mini Switch",
-   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_usw_flex_mini_switch/friss.html",
-   "price": "7 500 Ft",
-   "on_hold": false,
-   "location": "Sopron",
-   "posted": "ma 14:02",
-   "category": "Switch",
-   "last_seen": "2026-12-11 15:56",
-   "first_seen": "2026-12-05 12:52",
-   "notified": true,
-   "is_new": false
-  },
-  {
    "id": "hva-7832184",
    "source": "HardverApró",
    "title": "Ubiquiti AC LR AP + Poe adapter",
@@ -325,9 +310,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "ma 07:54",
+   "posted": "ma 17:16",
    "category": "Access point",
-   "last_seen": "2027-01-01 14:41",
+   "last_seen": "2027-01-01 18:20",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -374,21 +359,6 @@
    "category": "Access point",
    "last_seen": "2026-12-22 13:43",
    "first_seen": "2026-11-22 16:51",
-   "notified": true,
-   "is_new": false
-  },
-  {
-   "id": "hva-7801336",
-   "source": "HardverApró",
-   "title": "Ubiquiti UniFi U6 Mesh Wi-Fi 6 Access Point + PoE injektor",
-   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_u6_mesh_wi-fi_6_access_point_poe_in/friss.html",
-   "price": "30 000 Ft",
-   "on_hold": true,
-   "location": "XXI. kerület",
-   "posted": "2026-12-01",
-   "category": "Access point",
-   "last_seen": "2026-12-11 15:56",
-   "first_seen": "2026-11-16 07:37",
    "notified": true,
    "is_new": false
   }
