@@ -1,6 +1,6 @@
 # UniFi access points & switches
 
-Last update: **2027-01-01 11:58** (Budapest time) · 25 listings · 🆕 = new in the last run
+Last update: **2027-01-01 14:41** (Budapest time) · 26 listings · 🆕 = new in the last run
 
 ## Access point (17)
 
@@ -24,10 +24,11 @@ Last update: **2027-01-01 11:58** (Budapest time) · 25 listings · 🆕 = new i
 |  | [Ubiquiti UAP-AC-PRO - bontatlan csomagolás](https://hardverapro.hu/apro/ubiquiti_uap-ac-pro_bontatlan_csomagolas/friss.html) | 33 000 Ft | I. kerület, XVI. kerület, Pécel | HardverApró | ma 07:10 |
 |  | [Ubiquiti UniFi U6 Mesh Wi-Fi 6 Access Point + PoE injektor](https://hardverapro.hu/apro/ubiquiti_unifi_u6_mesh_wi-fi_6_access_point_poe_in/friss.html) | 30 000 Ft (on hold) | XXI. kerület | HardverApró | 2026-12-01 |
 
-## Switch (7)
+## Switch (8)
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
+| 🆕 | [Ubiquiti Unifi Pro 48 PoE (USW-Pro-48-POE) bontatlan csomagolásban](https://hardverapro.hu/apro/ubiquiti_unifi_pro_48_poe_usw-pro-48-poe_bontatlan_2/friss.html) | 323 800 Ft | Kunfehértó | HardverApró | ma 12:20 |
 |  | [Ubiquiti UniFi Switch 24 PoE (US-24-500W)](https://hardverapro.hu/apro/ubiquiti_unifi_switch_24_poe_us-24-500w/friss.html) | 80 000 Ft | Kecskemét | HardverApró | ma 12:00 |
 |  | [Ubiquiti UniFi csomag - US-48, Cloud Key Gen2 Plus 2TB + rack - egyben, 80000Ft+ÁFA](https://hardverapro.hu/apro/ubiquiti_unifi_csomag_us-48_cloud_key_gen2_plus_2t/friss.html) | 101 600 Ft | VIII. kerület | HardverApró | 2026-12-18 |
 |  | [Unifi 24 port PoE Gen2 USW-24-POE switch eladó](https://hardverapro.hu/apro/unifi_24_port_poe_gen2_usw-24-poe_switch_elado/friss.html) | 125 000 Ft | Kecskemét | HardverApró | tegnap 20:37 |
@@ -40,4 +41,4 @@ Last update: **2027-01-01 11:58** (Budapest time) · 25 listings · 🆕 = new i
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
-|  | [Unifi EFG, Switch, AP, Viewport eladó!](https://hardverapro.hu/apro/unifi_switch_kamera_ap_udm-se_eladok/friss.html) | 100 000 Ft | Szolnok | HardverApró | ma 06:00 |
+|  | [Unifi EFG, Switch, AP, Viewport eladó!](https://hardverapro.hu/apro/unifi_switch_kamera_ap_udm-se_eladok/friss.html) | 100 000 Ft | Szolnok | HardverApró | ma 12:00 |
