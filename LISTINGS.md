@@ -1,8 +1,8 @@
 # UniFi access points & switches
 
-Last update: **2027-01-02 11:16** (Budapest time) · 24 listings · 🆕 = new in the last run
+Last update: **2027-01-02 13:17** (Budapest time) · 22 listings · 🆕 = new in the last run
 
-## Access point (16)
+## Access point (14)
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
@@ -17,10 +17,8 @@ Last update: **2027-01-02 11:16** (Budapest time) · 24 listings · 🆕 = new i
 |  | [Unifi AP Börze](https://hardverapro.hu/apro/unifi_ap_borze/friss.html) | 10 000 Ft (on hold) | XV. kerület | HardverApró | tegnap 09:13 |
 |  | [ÚJ, bontatlan Ubiquiti UniFi U7-Lite (WiFi 7) Access Point eladó](https://hardverapro.hu/apro/uj_bontatlan_ubiquiti_unifi_u7-lite_wifi_7_access/friss.html) | 40 000 Ft | XIV. kerület | HardverApró | 2026-12-11 |
 |  | [2 db Ubiquiti UniFi UAP-AC-LR AC Long Range Wi-Fi Access Point](https://hardverapro.hu/apro/2_db_ubiquiti_unifi_uap-ac-lr_ac_long_range_wi-fi/friss.html) | 20 000 Ft (on hold) | Budapest | HardverApró | 2026-12-14 |
-|  | [Ubiquiti Unifi U7 mesh - új Wifi7](https://hardverapro.hu/apro/ubiquiti_unifi_u7_mesh_uj_wifi7/friss.html) | 60 000 Ft (on hold) | XXII. kerület, Győr, Pusztaszabolcs | HardverApró | tegnap 07:42 |
 |  | [Ubiquiti AC LR AP + Poe adapter](https://hardverapro.hu/apro/ubiquiti_ac_lr_ap_poe_adapter/friss.html) | 24 990 Ft | Budapest | HardverApró | tegnap 23:25 |
 |  | [Ubiquiti UniFi nanoHD access point (WiFi 5, 4x4 MU-MIMO, PoE injektorral)](https://hardverapro.hu/apro/ubiquiti_unifi_nanohd_access_point_wifi_5_4x4_mu-m/friss.html) | 25 900 Ft | Debrecen | HardverApró | ma 07:06 |
-|  | [Ubiquiti unifi UK Ultra kültéri Access Point](https://hardverapro.hu/apro/ubiquiti_unifi_uk_ultra_kulteri_access_point_uj/friss.html) | 26 000 Ft (on hold) | Budapest, Győr, Pusztaszabolcs | HardverApró | tegnap 07:42 |
 |  | [Ubiquiti UAP-AC-PRO - bontatlan csomagolás](https://hardverapro.hu/apro/ubiquiti_uap-ac-pro_bontatlan_csomagolas/friss.html) | 33 000 Ft | I. kerület, XVI. kerület, Pécel | HardverApró | ma 07:10 |
 
 ## Switch (7)
@@ -39,4 +37,4 @@ Last update: **2027-01-02 11:16** (Budapest time) · 24 listings · 🆕 = new i
 
 | | Item | Price | Location | Site | Posted |
 |---|---|---|---|---|---|
-|  | [Unifi EFG, Switch, AP, Viewport eladó!](https://hardverapro.hu/apro/unifi_switch_kamera_ap_udm-se_eladok/friss.html) | 100 000 Ft | Szolnok | HardverApró | ma 06:00 |
+|  | [Unifi EFG, Switch, AP, Viewport eladó!](https://hardverapro.hu/apro/unifi_switch_kamera_ap_udm-se_eladok/friss.html) | 100 000 Ft | Szolnok | HardverApró | ma 12:00 |

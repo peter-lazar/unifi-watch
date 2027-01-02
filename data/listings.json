@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 11:16",
+ "updated": "2027-01-02 13:17",
  "last_push_day": "2027-01-01",
  "listings": [
   {
@@ -25,9 +25,9 @@
    "price": "100 000 Ft",
    "on_hold": false,
    "location": "Szolnok",
-   "posted": "ma 06:00",
+   "posted": "ma 12:00",
    "category": "Access point + Switch",
-   "last_seen": "2027-01-02 11:16",
+   "last_seen": "2027-01-02 13:17",
    "first_seen": "2026-12-30 22:17",
    "notified": true,
    "is_new": false
@@ -57,7 +57,7 @@
    "location": "Nagykáta",
    "posted": "2026-12-29",
    "category": "Access point",
-   "last_seen": "2027-01-02 11:16",
+   "last_seen": "2027-01-02 13:17",
    "first_seen": "2026-12-29 11:53",
    "notified": true,
    "is_new": false
@@ -72,7 +72,7 @@
    "location": "XXI. kerület",
    "posted": "ma 07:42",
    "category": "Access point",
-   "last_seen": "2027-01-02 11:16",
+   "last_seen": "2027-01-02 13:17",
    "first_seen": "2026-12-23 13:21",
    "notified": true,
    "is_new": false
@@ -87,7 +87,7 @@
    "location": "I. kerület, XVI. kerület, Pécel",
    "posted": "ma 10:50",
    "category": "Access point",
-   "last_seen": "2027-01-02 11:16",
+   "last_seen": "2027-01-02 13:17",
    "first_seen": "2026-12-22 21:49",
    "notified": true,
    "is_new": false
@@ -102,7 +102,7 @@
    "location": "XIX. kerület",
    "posted": "2026-12-23",
    "category": "Access point",
-   "last_seen": "2027-01-02 11:16",
+   "last_seen": "2027-01-02 13:17",
    "first_seen": "2026-12-21 23:34",
    "notified": true,
    "is_new": false
@@ -117,7 +117,7 @@
    "location": "Kecskemét",
    "posted": "ma 12:00",
    "category": "Switch",
-   "last_seen": "2027-01-01 18:20",
+   "last_seen": "2027-01-02 13:17",
    "first_seen": "2026-12-21 01:24",
    "notified": true,
    "is_new": false
@@ -147,7 +147,7 @@
    "location": "VIII. kerület",
    "posted": "2026-12-18",
    "category": "Switch",
-   "last_seen": "2027-01-02 11:16",
+   "last_seen": "2027-01-02 13:17",
    "first_seen": "2026-12-18 16:44",
    "notified": true,
    "is_new": false
@@ -192,7 +192,7 @@
    "location": "Sopron",
    "posted": "2026-12-16",
    "category": "Access point",
-   "last_seen": "2027-01-02 11:16",
+   "last_seen": "2027-01-02 13:17",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -237,7 +237,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2027-01-02 11:16",
+   "last_seen": "2027-01-02 13:17",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -252,23 +252,8 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2027-01-02 11:16",
+   "last_seen": "2027-01-02 13:17",
    "first_seen": "2026-12-11 15:56",
-   "notified": true,
-   "is_new": false
-  },
-  {
-   "id": "hva-7834027",
-   "source": "HardverApró",
-   "title": "Ubiquiti Unifi U7 mesh - új Wifi7",
-   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_u7_mesh_uj_wifi7/friss.html",
-   "price": "60 000 Ft",
-   "on_hold": true,
-   "location": "XXII. kerület, Győr, Pusztaszabolcs",
-   "posted": "tegnap 07:42",
-   "category": "Access point",
-   "last_seen": "2026-12-12 12:11",
-   "first_seen": "2026-12-06 12:48",
    "notified": true,
    "is_new": false
   },
@@ -312,7 +297,7 @@
    "location": "Debrecen",
    "posted": "ma 07:06",
    "category": "Access point",
-   "last_seen": "2027-01-02 11:16",
+   "last_seen": "2027-01-02 13:17",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
@@ -329,21 +314,6 @@
    "category": "Switch",
    "last_seen": "2026-12-31 14:09",
    "first_seen": "2026-12-02 11:54",
-   "notified": true,
-   "is_new": false
-  },
-  {
-   "id": "hva-7822444",
-   "source": "HardverApró",
-   "title": "Ubiquiti unifi UK Ultra kültéri Access Point",
-   "url": "https://hardverapro.hu/apro/ubiquiti_unifi_uk_ultra_kulteri_access_point_uj/friss.html",
-   "price": "26 000 Ft",
-   "on_hold": true,
-   "location": "Budapest, Győr, Pusztaszabolcs",
-   "posted": "tegnap 07:42",
-   "category": "Access point",
-   "last_seen": "2026-12-12 12:11",
-   "first_seen": "2026-11-28 22:59",
    "notified": true,
    "is_new": false
   },
