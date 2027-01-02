@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 06:57",
+ "updated": "2027-01-02 11:16",
  "last_push_day": "2027-01-01",
  "listings": [
   {
@@ -27,7 +27,7 @@
    "location": "Szolnok",
    "posted": "ma 06:00",
    "category": "Access point + Switch",
-   "last_seen": "2027-01-02 06:57",
+   "last_seen": "2027-01-02 11:16",
    "first_seen": "2026-12-30 22:17",
    "notified": true,
    "is_new": false
@@ -57,7 +57,7 @@
    "location": "Nagykáta",
    "posted": "2026-12-29",
    "category": "Access point",
-   "last_seen": "2027-01-02 06:57",
+   "last_seen": "2027-01-02 11:16",
    "first_seen": "2026-12-29 11:53",
    "notified": true,
    "is_new": false
@@ -70,9 +70,9 @@
    "price": "15 000 Ft",
    "on_hold": false,
    "location": "XXI. kerület",
-   "posted": "2026-12-29",
+   "posted": "ma 07:42",
    "category": "Access point",
-   "last_seen": "2027-01-02 06:57",
+   "last_seen": "2027-01-02 11:16",
    "first_seen": "2026-12-23 13:21",
    "notified": true,
    "is_new": false
@@ -85,9 +85,9 @@
    "price": "33 000 Ft",
    "on_hold": false,
    "location": "I. kerület, XVI. kerület, Pécel",
-   "posted": "ma 10:18",
+   "posted": "ma 10:50",
    "category": "Access point",
-   "last_seen": "2027-01-01 11:58",
+   "last_seen": "2027-01-02 11:16",
    "first_seen": "2026-12-22 21:49",
    "notified": true,
    "is_new": false
@@ -102,7 +102,7 @@
    "location": "XIX. kerület",
    "posted": "2026-12-23",
    "category": "Access point",
-   "last_seen": "2027-01-02 06:57",
+   "last_seen": "2027-01-02 11:16",
    "first_seen": "2026-12-21 23:34",
    "notified": true,
    "is_new": false
@@ -147,7 +147,7 @@
    "location": "VIII. kerület",
    "posted": "2026-12-18",
    "category": "Switch",
-   "last_seen": "2027-01-02 06:57",
+   "last_seen": "2027-01-02 11:16",
    "first_seen": "2026-12-18 16:44",
    "notified": true,
    "is_new": false
@@ -192,7 +192,7 @@
    "location": "Sopron",
    "posted": "2026-12-16",
    "category": "Access point",
-   "last_seen": "2027-01-02 06:57",
+   "last_seen": "2027-01-02 11:16",
    "first_seen": "2026-12-14 14:55",
    "notified": true,
    "is_new": false
@@ -237,7 +237,7 @@
    "location": "XIV. kerület",
    "posted": "2026-12-11",
    "category": "Access point",
-   "last_seen": "2027-01-02 06:57",
+   "last_seen": "2027-01-02 11:16",
    "first_seen": "2026-12-11 20:27",
    "notified": true,
    "is_new": false
@@ -252,7 +252,7 @@
    "location": "Budapest",
    "posted": "2026-12-14",
    "category": "Access point",
-   "last_seen": "2027-01-02 06:57",
+   "last_seen": "2027-01-02 11:16",
    "first_seen": "2026-12-11 15:56",
    "notified": true,
    "is_new": false
@@ -310,9 +310,9 @@
    "price": "25 900 Ft",
    "on_hold": false,
    "location": "Debrecen",
-   "posted": "tegnap 17:16",
+   "posted": "ma 07:06",
    "category": "Access point",
-   "last_seen": "2027-01-02 06:57",
+   "last_seen": "2027-01-02 11:16",
    "first_seen": "2026-12-04 21:51",
    "notified": true,
    "is_new": false
